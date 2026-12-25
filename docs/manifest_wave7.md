@@ -88,9 +88,10 @@ bone white, rusted bronze, cold moonlight, witchfire green.
   for the watchman), and the **Sanctuary Dome** (2 — the dome over the
   court — and THE SANCTUARY DOME, reworked again (script 2): 1 mana,
   the full castle-shield — Your castle gains 1 defence. / Your castle
-  takes 1 less damage today. / Multicast, and BOTH castle lines repeat
-  (the wall and the ward alike: a castle line repeats, script 2; the
-  set declares scriptVersion 2).
+  takes 1 less damage today., at 1. Its multicast was the bridge to
+  script 2 and left again (the dome made no sense repeating itself):
+  the grammar's rule stays — a castle line repeats — for the next set
+  that wants it; the set still declares scriptVersion 2.
 - **The Bone Palisade** (wave six, riding this pass) files to Spell:
   Your castle gains 2 defence., at 2 — the camp's day-wall, the
   Hollow Decree's cheap twin. The wave files to no enchantment at
