@@ -13,17 +13,19 @@ the game's copy lives in its git history. Grows with the waves.)
 
 **Laurel** (`laurel`) is a set that stands alone, like every set: its
 pool is its own cards and nothing else. Rome (docs/FACTIONS.md holds
-the factions' canon — this set is its first full dress): one hundred and twenty-one
+the factions' canon — this set is its first full dress): one hundred and thirty-seven
 cards are in (the set repository's `cards.json`) — the thirty-five of
 the opening delivery (the Pearl Court left, its artwork unusable), the Empty Throne's three, wave three's thirteen,
 wave four's fourteen (the delivery), wave five's thirteen (the
 mechanics wave), wave six's fourteen (the siege wave), wave
-seven's fourteen (the answer wave), and wave eight's fifteen (the
-hatchlings) — a full
+seven's fourteen (the answer wave), wave eight's fifteen (the
+hatchlings), the capitals' two (the seats), and wave nine's fourteen
+(the muster) — a full
 spread of the five factions. Every artwork arrived with its card and
 is printed (`art/`, kept with the prompts in `originals/`;
 `manifest_wave1.md` — the delivery CSVs brought in per
-`manifest_wave4.md`, `manifest_wave6.md` and `manifest_wave8.md`).
+`manifest_wave4.md`, `manifest_wave6.md`, `manifest_wave8.md` and
+`manifest_capitals.md`).
 
 **THE EMPTY THRONE — the set's background.** Nine years ago the last
 emperor died without an heir, and that night the Dark Lantern on the
@@ -218,7 +220,9 @@ dress; each answers in its own way):
   the Legion; wave five the Second Summons and the Mist Messenger (the
   draw is scarce — a card that draws prices in the rare slot); wave
   six the Shield of the Ninth (a thing canonically scarce — the lost
-  legion's last shield); wave seven the Census Wind (the mass rite's
+  legion's last shield); the
+  capitals the seats themselves (one of a kind — the Ten Thousand
+  Banners and the Silent Throne, the fortress walls that pay the tax); wave seven the Census Wind (the mass rite's
   wind — the multicast bounce, a big turn's play). Everything else
   prices on the curve.
 - **The cities took the bonus variants their faction did not hold** —
@@ -236,8 +240,12 @@ dress; each answers in its own way):
   further: the Old Rampart is the Empire's palisade (attack 2 or less
   breaks on it), the Tide Gate the court's thorns (what enters pays 2
   at the door), the Rootfast Stones the frontier's ward (only
-  creatures at dusk count). The Red Banner still keeps no city: the
-  legions sleep in camps, not cities.
+  creatures at dusk count). The Red Banner kept no city — the legions
+  slept in camps — until the seat itself: **the Ten Thousand
+  Banners**, where every road ends and every march begins, beside the
+  Silent Throne below the ground. And the arenas muster: the Red
+  Colosseum's wall mends (the garrison refills), the White
+  Colosseum's discount drills the watch.
 - **Where the story goes next** — seeds, not cards: whether the omen
   birds ever say no; what the embassy brought back besides its honor
   guards; how far north the vote pile has to lean; and the roll's
