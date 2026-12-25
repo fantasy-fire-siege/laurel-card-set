@@ -1,8 +1,8 @@
 # Laurel — wave eight: the manifest (Laurel 108–122)
 
 Fifteen new cards (the set repository's `cards.json`, the EIGHTH WAVE —
-the hatchlings wave): three a faction, all fifteen CREATURES, all
-fifteen COMMONS — the 1–2 band the curve rework called for, born at
+the hatchlings wave): three a faction — fourteen creatures and one
+defensive spell, all COMMONS — the 1–2 band the curve rework called for, born at
 it. Three Empire, three Red Banner, three House of Nobles, three
 Gaian, three Dark Legion: the couriers and scouts and small wild
 things of an interregnum's summer. No rare — the hatchlings price on
@@ -21,7 +21,10 @@ The delivery's notes carried design briefs — filed to the grammar:
 the "cheap haste" pair takes CHARGE (the Roof Runner — with the
 Breach nip: every company swing delivers 1 to the castle — and the
 Bubble Courier, hers at the slot's top, 2/1); the "1/1 fliers" take FLYING (the Forum Sparrow, the Bramble
-Wren, the Ember Wisp); the scouts and darters take INFILTRATE (the
+Wren); and the EMBER WISP files to the defender's ward — a spell now,
+not a creature: Your castle takes 1 less damage today., at 1 (the
+delivery said 1/1 flier; the wisp's light wards the camp instead);
+the scouts and darters take INFILTRATE (the
 Whistle Scout, the Fry Skirmisher, the Moss Sprite); the "vanilla
 beaters" stay plain (the Pack Mule and the Antler Fawn at 2), and
 the Bone Pip's oversized cuirass buys its extra point with FATIGUE —

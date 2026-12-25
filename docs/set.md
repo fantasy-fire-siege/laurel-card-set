@@ -192,13 +192,15 @@ dress; each answers in its own way):
   (`manifest_wave8.md`), all creatures, all commons: the 1–2 band the
   curve rework called for. The couriers and runners (the Roof Runner,
   the Bubble Courier — Charge), the fliers (the Forum Sparrow, the
-  Bramble Wren, the Ember Wisp), the scouts and darters (the Whistle
+  Bramble Wren), the scouts and darters (the Whistle
   Scout, the Fry Skirmisher, the Moss Sprite — Infiltrate), the
   beaters (the Pack Mule, the Antler Fawn, the Bone Pip), and the
   small machinery of a summer interregnum: the Sling Brat's nip, the
   Torch Bearer's unpreventable first flame (Focussed strike beside the
   Arrival's strike at the enemy castle — the wall-gain was dead in an
-  attacker's hand), the Anemone Keeper's shrimp banner, the Grave
+  attacker's hand), the Anemone Keeper's shrimp banner,
+  the Ember Wisp filed to a ward at 1 — its light takes 1 off the
+  castle's day — the Grave
   Rat's last rat.
 
 - **The senate answers in order** — the count (the Wax Tablets) and
