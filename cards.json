@@ -570,7 +570,7 @@
     "rarity": "uncommon",
     "loyalty": 3,
     "attack": null,
-    "defense": "8",
+    "defense": "7",
     "ruleText": "Your spells deal 1 more damage.",
     "flavorText": "Pearl lamps, tail-finned dancers, and a palace that never surfaces. The court calls it a choice.",
     "artist": "",
@@ -679,7 +679,7 @@
     "loyalty": 3,
     "attack": null,
     "defense": "6",
-    "ruleText": "A creature that hits your castle takes 3 damage.",
+    "ruleText": "A creature that hits your castle takes 2 damage.",
     "flavorText": "Nine gates, and the witchfire does not distinguish between them.",
     "artist": "",
     "artworkLicensor": ""
