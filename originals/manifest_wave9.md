@@ -8,8 +8,7 @@ the curve — the hatchlings' older siblings. Laurel is one hundred and
 thirty-seven.
 
 The delivery's notes carried design briefs — filed to the grammar:
-the wallwright and the tower lower their lines (the Cyclops
-Wallwright's Arrival: wall 2; the Elephant Tower walks as a plain 3/4);
+the tower walks its wall (the Elephant Tower as a plain 3/4);
 the pickets and guards take BODYGUARD (the Shoal Marine — the drowned
 shoal enlisted in the river fleet — and the Oni Gateward); the march
 takes its pacer (the Minotaur Drummer's Arrival: the host +1/+0); the
@@ -54,3 +53,12 @@ bone white, rusted bronze, cold moonlight, witchfire green.
 | 12 | `c0cb2bc9-4569-4efd-a386-8480fa67e3a0.webp` | The Treant Hauler (Red Banner) | old mossy treant in rope harness hauls a sledge train of felled pines down the timber yard lane past tent lines and pioneers; hauler. |
 | 13 | `3713d4a6-ef84-4728-b4f6-368c899b4d67.webp` | The Red Colosseum (Red Banner) | the red half of the great ring rising over the red town, red-stone arcades tier over tier, crimson awnings and blank banners, dusk light, swallows over the arena gate; fortress-grade defence, minor effect: musters the red garrison. |
 | 14 | `8db05112-ca94-4397-9857-79d97f1fb88e.webp` | The White Colosseum (Empire) | the white half of the great ring rising over the white town, pale marble arcades tier over tier, gold-tipped awning masts, morning light, doves over the arena gate; fortress-grade defence, minor effect: drills the watch. |
+
+## The removal — the Cyclops Wallwright leaves
+
+The Wallwright is gone (the card, its artwork from `art/`, its prints
+and its manifest entry): the artwork did not hold up, and a
+wall-gain on a monster did not fit the game's shape — the walls belong
+to the cities, the spells and the pioneers' work. The delivery's
+record stays here and in the batch row. Laurel is one hundred and
+thirty-six.

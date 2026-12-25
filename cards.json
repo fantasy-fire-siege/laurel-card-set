@@ -2427,26 +2427,6 @@
     "artworkLicensor": ""
   },
   {
-    "guid": "ed7cf5c1-3d42-4adf-b1bf-80cf2b7863aa",
-    "name": "The Cyclops Wallwright",
-    "faction": "empire",
-    "type": "Creature",
-    "typeLine": "Creature — Cyclops",
-    "subType": "Cyclops",
-    "subTypes": [
-      "Cyclops"
-    ],
-    "cost": 4,
-    "rarity": "uncommon",
-    "loyalty": 1,
-    "attack": "2",
-    "defense": "3",
-    "ruleText": "Arrival: Your castle gains 2 defence.",
-    "flavorText": "One eye on the line. The plumb line does not lie.",
-    "artist": "",
-    "artworkLicensor": ""
-  },
-  {
     "guid": "f740cf52-9aa4-4f1b-9dd3-74a2267c138c",
     "name": "The Shoal Marine",
     "faction": "empire",
