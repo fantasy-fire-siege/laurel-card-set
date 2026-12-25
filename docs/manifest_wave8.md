@@ -28,8 +28,11 @@ Pip at 1); the token banner and the token rat take the token shape
 the Rat join the board); the pinger takes the nip (the Sling Brat's
 Use: 1 damage to the enemy castle, at 1 — Hill Slinger's shape a mana
 cheaper; an Arrival cannot target, and any-target damage is a spell's
-line — the gate said so twice); and the Torch Bearer lights the wall
-(Arrival: Your castle gains 1 defence). The `realm` column filed
+line — the gate said so twice); and the Torch Bearer carries the
+fire unpreventable (FOCUSED STRIKE — the game's cheapest, the user's
+call on the ladder — beside Arrival: Deal 1 damage to the enemy
+castle, the nip striking first: the attacker has no castle, and a
+wall-gain in his hand is dead text). The `realm` column filed
 unchanged.
 
 ## Style (every prompt started from this)
