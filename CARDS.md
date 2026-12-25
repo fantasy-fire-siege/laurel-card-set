@@ -12,7 +12,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Forum's Reader](print/laurel/ee86533f-d6ca-4139-b53e-69342ee733d3.webp) | The Empire | Creature — Herald | 2 | 1/2 | common |
 | [The Last Consul](print/laurel/bce098d7-3748-4ff0-bc22-36d9974f9d04.webp) | The Empire | Creature — Senator | 5 | 3/4 | rare |
 | [The Midnight Senator](print/laurel/39dd4dfe-ad8c-4fcf-9c9e-9b373adc73c8.webp) | The Empire | Creature — Senator | 2 | 1/2 | common |
-| [The Omen Birds](print/laurel/96e92d39-ee34-4f6d-90fb-339e5eabbd67.webp) | The Empire | Creature — Augur | 3 | 1/3 | uncommon |
+| [The Omen Birds](print/laurel/96e92d39-ee34-4f6d-90fb-339e5eabbd67.webp) | The Empire | Creature — Augur | 3 | 1/3 | rare |
 | [The Recruiting Sergeant](print/laurel/e1dae67e-76db-40a1-91df-9dd0cc56ce29.webp) | The Empire | Creature — Senator | 2 | 1/2 | common |
 | [The Senator's Address](print/laurel/c71e3fb6-6a45-47d3-b897-2d0c4907bfc8.webp) | The Empire | Creature — Senator | 2 | 2/2 | uncommon |
 | [The Silent Accuser](print/laurel/9648bc22-1313-4165-8ec8-6280c3033c34.webp) | The Empire | Creature — Accuser | 3 | 2/2 | uncommon |
