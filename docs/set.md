@@ -241,3 +241,7 @@ the 5/5 class retired for a 4/4 tops. The bodies trim to their new
 slot; the daily engines (a `Use:`), the monsters' 3-slot ("none is a
 2-cost line", card-script.md) and the fast mana hold as they are. The
 faces re-print; PRINT_EDITION rides.
+
+**The draw prices rare** (card-design.md 7.5, the grandfather clause
+gone): the Omen Birds join the rule — anything that draws cards is a
+rare.
