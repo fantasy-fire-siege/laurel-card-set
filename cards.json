@@ -1655,7 +1655,7 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "Your castle gains 1 defence.\nYour castle takes 1 less damage today.\nMulticast — one more target for each spell we cast before this today.",
+    "ruleText": "Your castle gains 1 defence.\nYour castle takes 1 less damage today.",
     "flavorText": "The dome covers the court, and every lamp lit before it widens the light.",
     "artist": "",
     "artworkLicensor": ""
