@@ -13,13 +13,15 @@ the game's copy lives in its git history. Grows with the waves.)
 
 **Laurel** (`laurel`) is a set that stands alone, like every set: its
 pool is its own cards and nothing else. Rome (docs/FACTIONS.md holds
-the factions' canon — this set is its first full dress): seventy-nine
-cards are in (`own-cards.ts`, the LAUREL block) — the thirty-six of
+the factions' canon — this set is its first full dress): ninety-three
+cards are in (the set repository's `cards.json`) — the thirty-six of
 the opening delivery, the Empty Throne's three, wave three's thirteen,
-wave four's fourteen (the delivery), and wave five's thirteen (the
-mechanics wave) — a full spread of the five factions. Every artwork arrived with its card and is printed
-(`card-assets/new/laurel-set/`, `manifest_wave1.md`; the delivery CSV
-brought in per `manifest_wave4.md`).
+wave four's fourteen (the delivery), wave five's thirteen (the
+mechanics wave), and wave six's fourteen (the siege wave) — a full
+spread of the five factions. Every artwork arrived with its card and
+is printed (`art/`, kept with the prompts in `originals/`;
+`manifest_wave1.md` — the delivery CSVs brought in per
+`manifest_wave4.md` and `manifest_wave6.md`).
 
 **THE EMPTY THRONE — the set's background.** Nine years ago the last
 emperor died without an heir, and that night the Dark Lantern on the
@@ -144,6 +146,29 @@ dress; each answers in its own way):
   roll: the Census of Bone (rows of nine, the count still short —
   swarm) and the **Seal of the Legion** (rare — pressed once a day,
   and two more of the dead answer).
+- **Wave five — the mechanics wave.** Thirteen more
+  (`manifest_wave5.md`): FLOW STATE — the creature grows +1/+1 whenever
+  its side casts a noncreature spell — and MULTICAST — each spell cast
+  today feeds the next one a target: the Apprentice, the Duelist, the
+  Chorister, the Forum's Reader, the Drilled Column; one multicast
+  answer a faction (the Censor's Edict, the Riptide Verdict, the
+  Volley Drill, the Root Network, the Grave Audit); the day's mana
+  (the Quaestor's Box, the Tide's Advance); the **Second Summons**
+  (rare — the mass rite) and the **Mist Messenger** (rare — the draw
+  is scarce; card-design.md rule 7).
+- **Wave six — the siege wave.** Fourteen more
+  (`manifest_wave6.md`): the walls, wards and shields every faction
+  keeps the growing roll out with. The Empire answers in order — the
+  Old Rampart's veteran palisade, the Warding Rite's chalk line, the
+  Consular Shield on its felt stand. The legions answer in drill —
+  the Testudo Close, the Sleepless Watch, the Covered Ford's peace.
+  The harbour answers in valves — the Pearl Bulwark, the Tide Gate,
+  the Sanctuary Dome, and the Nurse of the Shoal, who grows the shoal
+  a fry a day. The frontier answers in patience — the Bramble Gate
+  (0/4; it does not chase) and the Rootfast Stones. The dead answer
+  in duty — the Bone Palisade, and the **Shield of the Ninth** (rare —
+  the lost legion's last shield, planted upright in the barrow; it
+  never fell).
 
 - **The senate answers in order** — the count (the Wax Tablets) and
   the VETO (the Voice of Veto — the edict, the attacker's weakest
@@ -158,8 +183,9 @@ dress; each answers in its own way):
   Messed Up God and the Empty Throne; wave three the Last Consul and
   the Hollow Decree; wave four the Seal of
   the Legion; wave five the Second Summons and the Mist Messenger (the
-  draw is scarce — a card that draws prices in the rare slot). Everything
-  else prices on the curve.
+  draw is scarce — a card that draws prices in the rare slot); wave
+  six the Shield of the Ninth (a thing canonically scarce — the lost
+  legion's last shield). Everything else prices on the curve.
 - **The cities took the bonus variants their faction did not hold** —
   the pool's cities already hold every bonus line in some variant,
   and no two cities of a faction share one: the Shadowed Throne taxes
@@ -169,11 +195,16 @@ dress; each answers in its own way):
   2 at each dusk, Nereia's defence spells strike 1 harder, the Nine
   Gates burn 3 into whatever lands on them. Wave four gave the
   frontier its second: the Standing Vote raises 2 at each dusk (the
-  pile grows — the raise the Gaian did not hold). The Red Banner
-  still keeps no city: the legions sleep in camps, not cities.
+  pile grows — the raise the Gaian did not hold). Wave six went
+  further: the Old Rampart is the Empire's palisade (attack 2 or less
+  breaks on it), the Tide Gate the court's thorns (what enters pays 2
+  at the door), the Rootfast Stones the frontier's ward (only
+  creatures at dusk count). The Red Banner still keeps no city: the
+  legions sleep in camps, not cities.
 - **Where the story goes next** — seeds, not cards: whether the omen
   birds ever say no; what the embassy brought back besides its honor
   guards; how far north the vote pile has to lean; and the roll's
-  arithmetic — the night the congregation outnumbers the living. The
-  section grows with the waves.
+  arithmetic — the night the congregation outnumbers the living. Wave
+  six armed the living for that night; the night itself is not here
+  yet. The section grows with the waves.
 
