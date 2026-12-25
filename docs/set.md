@@ -108,7 +108,7 @@ dress; each answers in its own way):
 - **Wave one** — the opening delivery, thirty-six cards, all thirty-six
   artworks in and printed (`manifest_wave1.md`).
 - **Wave two — the story of the Empty Throne.** Three cards, three
-  views of one secret: **The Dark Lantern** (a relic, 3 — its `Use:`
+  views of one secret: **The Dark Lantern** (a relic, 2, rare — its `Use:`
   raises a 1/1 Skeleton a day; it went out the day the last emperor
   died), **The Messed Up God** (a Dark Legion creature, 5, rare —
   infiltrate: he is not stopped at the gates, because nobody knows to
