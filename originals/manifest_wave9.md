@@ -16,10 +16,11 @@ takes its pacer (the Minotaur Drummer's Arrival: the host +1/+0); the
 beasts take their keywords (the Griffin Outrider and the Harpy
 Dispatch fly, the Warg Picket infiltrates, the Hooded Basilisk
 overruns, the Treant Hauler's age buys a big body for FATIGUE); the
-Sapper undermines (Breach: 1 to the enemy castle); and the arenas are
-fortress walls with a minor line each (the Red Colosseum's rebuild
-musters the garrison, the White Colosseum's discount drills the
-watch). The `realm` column filed unchanged.
+Sapper undermines (Breach: 1 to the enemy castle); and the arenas are fortress walls
+with a minor line each (the Red Colosseum's rebuild musters the
+garrison, the White Colosseum's discount drills the watch) — tuned
+down to wall 10 after their first count (12 was too strong with a line
+attached). The `realm` column filed unchanged.
 
 ## Style (every prompt started from this)
 
