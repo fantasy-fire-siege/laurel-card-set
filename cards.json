@@ -1932,7 +1932,7 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "Freeze target creature.",
+    "ruleText": "Freeze target creature.\nMulticast — one more target for each spell we cast before this today.",
     "flavorText": "The reef keeps what it takes. The anchor does not argue.",
     "artist": "",
     "artworkLicensor": ""
