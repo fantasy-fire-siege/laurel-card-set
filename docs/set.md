@@ -1,0 +1,179 @@
+---
+title: Laurel
+---
+
+# Laurel — the set
+
+> Rome under the Empty Throne, a set that stands alone.
+
+(This is the set's canon — moved with the set when it became a repository of its own;
+the game's copy lives in its git history. Grows with the waves.)
+
+## Laurel
+
+**Laurel** (`laurel`) is a set that stands alone, like every set: its
+pool is its own cards and nothing else. Rome (docs/FACTIONS.md holds
+the factions' canon — this set is its first full dress): seventy-nine
+cards are in (`own-cards.ts`, the LAUREL block) — the thirty-six of
+the opening delivery, the Empty Throne's three, wave three's thirteen,
+wave four's fourteen (the delivery), and wave five's thirteen (the
+mechanics wave) — a full spread of the five factions. Every artwork arrived with its card and is printed
+(`card-assets/new/laurel-set/`, `manifest_wave1.md`; the delivery CSV
+brought in per `manifest_wave4.md`).
+
+**THE EMPTY THRONE — the set's background.** Nine years ago the last
+emperor died without an heir, and that night the Dark Lantern on the
+senate's altar went out. Something answered. It has answered every
+night since: each dawn the roll of the dead legions is longer. The
+senate keeps procedure — the count, the veto, the lamps of the forum
+that rebuild the wall by morning — and swears there has never been a
+god in the capital. A god walks the city in a beggar's robe with a
+dead flame at his belt, and nobody knows to look at him. He raises
+the empire's own dead as an anti-force, and the anti-force has one
+orders-of-the-day: the seat stays empty. Below the harbour, Nereia's
+court keeps a king who actually sits — the coral throne grew to fit
+him — and watches the empty one above the waterline. The Last Consul
+picked the crown off the steps because nobody argued. The legions
+march because the pay is honest. The hills never obeyed anyway, and
+wait.
+
+**The five factions — who keeps the interregnum** (the canon's Rome
+dress; each answers in its own way):
+
+- **The Empire — the political class.** The senate, the crown, the
+  forum's lamps: the people who own procedure, and procedure is what
+  keeps the empire alive with nobody on the throne. Their answer is
+  order — the count (the Wax Tablets), the VETO (the Voice of Veto —
+  the attacker's weakest creature dies, as the Ferryman does), the
+  Eternal Forum's wall. Their cards speak in ledgers, minutes and
+  tablets. Officially, there are no gods in the capital.
+- **The Red Banner — the soldiers.** The legions: the testudo, the
+  eagle, the ballista — the empire's other half, allied, doing its
+  half. Politics is not their trade; the pay is honest and the march
+  goes on. Their answer is the march and the ram: the Ash Road breaches
+  each dusk, Break the Gate cracks the castle, the Iron Testudo roofs
+  the host. Their cards speak drill-ground flat: "Gates are an opinion.
+  The legion brings the counterargument."
+- **The House of Nobles — the sunken people.** Nereia, the drowned
+  capital under the harbour: the fish-people in ruins their
+  conquerors never knew they kept — an anime-like people in
+  variations, not one kind: tail-finned mermaids and mermen,
+  fish-faced humanoids with scaled torsos and fish legs, deep-sea
+  folk of the darker trenches, the many branches of a sunken
+  Atlantis (docs/FACTIONS.md holds it as the canon; the manifests'
+  style blocks carry it to every prompt). They watch the empty throne above
+  the waterline and keep a court below where a king actually sits. The
+  water answered the coronation question first: their answer is the
+  water's tricks — the Pulling Deep bounces, the Trident guards, the
+  Coral Throne rallies, and the Embassy Below goes down in a diving
+  bell to negotiate with the court that never surfaces.
+- **The Gaian — the forest people.** Barbarians and elves in the
+  forests around the empire — the frontier Rome never tamed, only
+  rescheduled. The old religion keeps the hills: the Grove Council,
+  the Chieftain's Torc, the Antler Whisper. They do not fight for the
+  empire; they grow through whoever is in the way — and they vote
+  their own way (the Rookery Vote elects a champion, the Standing
+  Vote collects pebbles at every dusk). Their cards speak in weather
+  and patience.
+- **The Dark Legion — the raised dead.** The empire's own dead,
+  raised nightly and led by their god in disguise: the congregation
+  of the Empty Throne. Every soldier of the century is buried twice —
+  once for the living, once for the roll — and the roll is a census
+  of Rome that grows. Their answer is the march resumed: the Dead
+  March raises its column, the Bone Standard returns the fallen to
+  the board, the Hollow Decree holds the walls the living left. Their
+  cards speak in roll-call, duty after death.
+
+**The set's canon:**
+
+- **Nobody is named.** The dead emperor, the beggar god, the last
+  consul — offices, places and epithets only; nearly every card is
+  "The …". The god's "name" is the city's sneer: the Messed Up God.
+- **One god, unadmitted.** Exactly one God card — the Dark Legion's
+  leader — and the Empire denies him (docs/FACTIONS.md, the gods).
+- **Two Romes.** The city above the harbour and Nereia below it; the
+  coral throne answers the empty one.
+- **The bookkeeping holds the empire together.** The set's officials
+  are clerks, augurs, magistrates and registrars: the empire
+  administers the interregnum — omens, accusations, votes, a census —
+  while the dead keep their own roll. It stands alone: no card asks
+  for a second colour.
+
+**The waves:**
+
+- **Wave one** — the opening delivery, thirty-six cards, all thirty-six
+  artworks in and printed (`manifest_wave1.md`).
+- **Wave two — the story of the Empty Throne.** Three cards, three
+  views of one secret: **The Dark Lantern** (a relic, 3 — its `Use:`
+  raises a 1/1 Skeleton a day; it went out the day the last emperor
+  died), **The Messed Up God** (a Dark Legion creature, 5, rare —
+  infiltrate: he is not stopped at the gates, because nobody knows to
+  look; his `Use:` calls two more of the dead and costs him that day's
+  attack), and **The Empty Throne** (an Empire decree, 4, rare — the
+  seat he keeps empty, and it rules anyway: `Each dusk your castle
+  gains 2 defence.`).
+- **Wave three — the consul and the hollow decree.** Thirteen more
+  (`manifest_wave3.md`): the empire counts what it has and laws what
+  it lacks (the Recruiting Sergeant, the Governor's Writ, the Paved
+  Roads), and the **Last Consul** (rare) picks up the title that had
+  been empty for a decade — which is why nobody argued when he did.
+  The legions bring the wall and the standard (the Wall of Shields,
+  the Legion's Pay Chest, the Charging Standard); the drowned court
+  rings its harbour and crowns what it salvages (the Harbour Bells,
+  the Coral Diadem); the grove sends the Elder Grove and the Migrating
+  Herds; the dead legions muster their congregation — the Second
+  Grave (every soldier buried twice) and the **Hollow Decree** (rare),
+  a garrison mustered by a god nobody admits to, decreeing that the
+  walls themselves fight back.
+- **Wave four — the coronation.** Fourteen more (`manifest_wave4.md`):
+  the political class moves to fill the seat and the anti-force
+  paperwork. The empire reads it — the Omen Birds draw a card a day
+  (the augur's `Use:`), the Silent Accuser shows a blank tablet and
+  the magistrate's weakest creature dies for it, the Dream of the
+  City stands guard in a general's sleep. The legions keep it — the
+  Centurion's Vigil shields a creature a day, the Uneasy Truce binds
+  one (the legion's first peace), the Muster Scroll raises two
+  soldiers. The drowned court is negotiated with properly — the
+  Embassy Below returns with two honor guards, the Salt Oracle pays
+  the court's mana a day, the Dowry of Pearls shows its worth. The
+  frontier votes — the Rookery Vote elects (the set's first ELVES on
+  a card: the druid's antler crown), the Mist Messenger carries the
+  bundle (a card with it), and the **Standing Vote** is the
+  frontier's second city: the pile leans north, and the castle it
+  defends gains 2 at every dusk. And the dead legions keep their
+  roll: the Census of Bone (rows of nine, the count still short —
+  swarm) and the **Seal of the Legion** (rare — pressed once a day,
+  and two more of the dead answer).
+
+- **The senate answers in order** — the count (the Wax Tablets) and
+  the VETO (the Voice of Veto — the edict, the attacker's weakest
+  creature dies, as the Ferryman does). The Eternal Forum is the wall;
+  the Senator's Address talks the enemy wall loose (since the roles
+  split — siege.md 3.42 — its Arrival strikes the castle: a creature
+  the defender cannot cast had no use raising a wall).
+- **The rares stay scarce** (card-design.md 7): wave one's three —
+  the Coral Throne (a king), the Warbrand (the legion's legendary
+  gladius, the set's first equipment, carried like the Khopesh), the
+  Gold Laureate (the crown — the war's purse); wave two added the
+  Messed Up God and the Empty Throne; wave three the Last Consul and
+  the Hollow Decree; wave four the Seal of
+  the Legion; wave five the Second Summons and the Mist Messenger (the
+  draw is scarce — a card that draws prices in the rare slot). Everything
+  else prices on the curve.
+- **The cities took the bonus variants their faction did not hold** —
+  the pool's cities already hold every bonus line in some variant,
+  and no two cities of a faction share one: the Shadowed Throne taxes
+  the raid's first cast (2 more, on a wall of 5 — the wave-two nerf:
+  the throne rules thin), the Eternal Forum raises 2 at each dusk,
+  the Pearl Court admits at most 2 attackers, the Drowned Forum raises
+  2 at each dusk, Nereia's defence spells strike 1 harder, the Nine
+  Gates burn 3 into whatever lands on them. Wave four gave the
+  frontier its second: the Standing Vote raises 2 at each dusk (the
+  pile grows — the raise the Gaian did not hold). The Red Banner
+  still keeps no city: the legions sleep in camps, not cities.
+- **Where the story goes next** — seeds, not cards: whether the omen
+  birds ever say no; what the embassy brought back besides its honor
+  guards; how far north the vote pile has to lean; and the roll's
+  arithmetic — the night the congregation outnumbers the living. The
+  section grows with the waves.
+
