@@ -9,7 +9,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Eternal Forum](print/laurel/ec9dd2b3-3559-4992-9469-75991b8c0d76.webp) | The Empire | City | — | wall 6 | uncommon |
 | [The Old Rampart](print/laurel/5e99cbd4-d7a5-4425-bdbc-319a0695a2c2.webp) | The Empire | City | — | wall 5 | uncommon |
 | [The Shadowed Throne](print/laurel/3984d8fb-6032-45f7-a989-ac7d39a5b6ab.webp) | The Empire | City | — | wall 5 | uncommon |
-| [The White Colosseum](print/laurel/8db05112-ca94-4397-9857-79d97f1fb88e.webp) | The Empire | City | — | wall 12 | uncommon |
+| [The White Colosseum](print/laurel/8db05112-ca94-4397-9857-79d97f1fb88e.webp) | The Empire | City | — | wall 10 | uncommon |
 | [The Cyclops Wallwright](print/laurel/ed7cf5c1-3d42-4adf-b1bf-80cf2b7863aa.webp) | The Empire | Creature — Cyclops | 4 | 2/3 | uncommon |
 | [The Elephant Tower](print/laurel/1053cf04-fb7e-4844-8b01-a0529f85850e.webp) | The Empire | Creature — Elephant | 5 | 3/4 | uncommon |
 | [The Forum Sparrow](print/laurel/d3c79d10-5684-46e9-816c-310e868de016.webp) | The Empire | Creature — Bird | 1 | 1/1 | common |
@@ -39,7 +39,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Dream of the City](print/laurel/e5a9c1d7-3d01-4b72-9ba8-24077c1d5d53.webp) | The Empire | Enchantment | 2 | — | common |
 | [The Governor's Writ](print/laurel/1ecdc60c-f653-45b4-8e11-9b7d86644b1a.webp) | The Empire | Enchantment | 4 | — | common |
 | [The Purple Veil](print/laurel/f2f48168-473e-4f01-be8e-f5866c4c11e4.webp) | The Empire | Enchantment | 3 | — | common |
-| [The Red Colosseum](print/laurel/3713d4a6-ef84-4728-b4f6-368c899b4d67.webp) | Red Banner | City | — | wall 12 | uncommon |
+| [The Red Colosseum](print/laurel/3713d4a6-ef84-4728-b4f6-368c899b4d67.webp) | Red Banner | City | — | wall 10 | uncommon |
 | [The Ten Thousand Banners](print/laurel/145aae13-aceb-4481-bf0c-4baa16dfb5af.webp) | Red Banner | City | — | wall 14 | rare |
 | [The Ash Road](print/laurel/d79a4cc0-7879-467c-8ee1-af8f4c3f03b3.webp) | Red Banner | Creature — Centurion | 2 | 1/2 | uncommon |
 | [The Centurion's Vigil](print/laurel/9518cb0d-670d-41c6-95cb-c10032a47338.webp) | Red Banner | Creature — Centurion | 3 | 2/3 | uncommon |
