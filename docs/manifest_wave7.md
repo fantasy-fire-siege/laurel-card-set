@@ -78,8 +78,16 @@ bone white, rusted bronze, cold moonlight, witchfire green.
 - **The Sanctuary Dome** covers the court itself: Your castle gains 1
   defence., at 1 (was the +1/+1 aura) — the wave's one enchantment is
   the Purple Veil now.
-- **The Warding Rite** files to Spell and keeps its one ward (Shield,
-  at 1) — the cheapest answer in the set.
+- **THE WARD — a new effect of the script** (card-script.md 0.76,
+  ffs-rules pushed first): `Your castle takes N less damage today.` —
+  the castle's pool for the day, spent by whatever lands (the
+  attacker swings for 10, the ward takes 2 of it, exactly once); a
+  focussed strike goes through; two wards add. Three cards carry it:
+  the **Warding Rite** (2 — the defender's ward, was Shield, the
+  attacker's toy), the **Signal Fires** (3 — the ward beside Shield
+  for the watchman), and the **Sanctuary Dome** (2 — the dome over the
+  court; its multicast was dropped — the rider needs a targeted line,
+  and the ward aims at no creature).
 - **The Bone Palisade** (wave six, riding this pass) files to Spell:
   Your castle gains 2 defence., at 2 — the camp's day-wall, the
   Hollow Decree's cheap twin. The wave files to no enchantment at
