@@ -13,14 +13,14 @@ the game's copy lives in its git history. Grows with the waves.)
 
 **Laurel** (`laurel`) is a set that stands alone, like every set: its
 pool is its own cards and nothing else. Rome (docs/FACTIONS.md holds
-the factions' canon — this set is its first full dress): one hundred and thirty-seven
+the factions' canon — this set is its first full dress): one hundred and thirty-six
 cards are in (the set repository's `cards.json`) — the thirty-five of
 the opening delivery (the Pearl Court left, its artwork unusable), the Empty Throne's three, wave three's thirteen,
 wave four's fourteen (the delivery), wave five's thirteen (the
 mechanics wave), wave six's fourteen (the siege wave), wave
 seven's fourteen (the answer wave), wave eight's fifteen (the
-hatchlings), the capitals' two (the seats), and wave nine's fourteen
-(the muster) — a full
+hatchlings), the capitals' two (the seats), and wave nine's thirteen
+(the muster — the Cyclops Wallwright left, its artwork and its shape) — a full
 spread of the five factions. Every artwork arrived with its card and
 is printed (`art/`, kept with the prompts in `originals/`;
 `manifest_wave1.md` — the delivery CSVs brought in per

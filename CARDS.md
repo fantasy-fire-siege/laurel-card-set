@@ -1,6 +1,6 @@
 # Every card of Laurel
 
-137 cards, in faction and type order. The name links the card's printed
+136 cards, in faction and type order. The name links the card's printed
 face; the PDF and the page pictures in `docs/` show the whole set
 ("What's inside" in the README).
 
@@ -10,7 +10,6 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Old Rampart](print/laurel/5e99cbd4-d7a5-4425-bdbc-319a0695a2c2.webp) | The Empire | City | — | wall 5 | uncommon |
 | [The Shadowed Throne](print/laurel/3984d8fb-6032-45f7-a989-ac7d39a5b6ab.webp) | The Empire | City | — | wall 5 | uncommon |
 | [The White Colosseum](print/laurel/8db05112-ca94-4397-9857-79d97f1fb88e.webp) | The Empire | City | — | wall 10 | uncommon |
-| [The Cyclops Wallwright](print/laurel/ed7cf5c1-3d42-4adf-b1bf-80cf2b7863aa.webp) | The Empire | Creature — Cyclops | 4 | 2/3 | uncommon |
 | [The Elephant Tower](print/laurel/1053cf04-fb7e-4844-8b01-a0529f85850e.webp) | The Empire | Creature — Elephant | 5 | 3/4 | uncommon |
 | [The Forum Sparrow](print/laurel/d3c79d10-5684-46e9-816c-310e868de016.webp) | The Empire | Creature — Bird | 1 | 1/1 | common |
 | [The Forum's Reader](print/laurel/ee86533f-d6ca-4139-b53e-69342ee733d3.webp) | The Empire | Creature — Herald | 2 | 1/2 | common |
