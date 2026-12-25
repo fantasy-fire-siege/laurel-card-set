@@ -77,7 +77,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Pearl Court](print/laurel/99967fc0-8e0a-442d-b2d0-6830bf0211f7.webp) | House of Nobles | City | — | wall 6 | uncommon |
 | [The Tide Gate](print/laurel/8cb72d39-c1b5-420d-89b2-4ac8d4248ebd.webp) | House of Nobles | City | — | wall 6 | uncommon |
 | [The Anemone Keeper](print/laurel/7e70ac95-2eaa-497a-9394-e513e087cc12.webp) | House of Nobles | Creature — Seafolk Keeper | 1 | 0/1 | common |
-| [The Bubble Courier](print/laurel/e9a3f892-9a74-4d45-8815-4138bfbc56cd.webp) | House of Nobles | Creature — Seafolk Courier | 1 | 1/1 | common |
+| [The Bubble Courier](print/laurel/e9a3f892-9a74-4d45-8815-4138bfbc56cd.webp) | House of Nobles | Creature — Seafolk Courier | 1 | 2/1 | common |
 | [The Coral Duelist](print/laurel/bd2bd72e-6aed-4af8-aa56-4499065f3268.webp) | House of Nobles | Creature — Merfolk Fencer | 2 | 1/2 | uncommon |
 | [The Coral Throne](print/laurel/18687d29-7205-4f25-842a-bc7af8c12999.webp) | House of Nobles | Creature — Seafolk King | 4 | 3/3 | rare |
 | [The Embassy Below](print/laurel/095412c4-5cf3-4cb4-964d-23a432791354.webp) | House of Nobles | Creature — Envoy | 3 | 2/2 | uncommon |
