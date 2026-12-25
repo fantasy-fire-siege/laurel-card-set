@@ -2,8 +2,7 @@
 
 Fourteen new cards (the set repository's `cards.json`, the SEVENTH
 WAVE — the answer wave): three Empire, three Red Banner, three House
-of Nobles, two Gaian, three Dark Legion — eight spells, five events,
-one enchantment. One rare (the Census Wind — the mass rite's wind, the
+of Nobles, two Gaian, three Dark Legion — ten spells, four events. One rare (the Census Wind — the mass rite's wind, the
 multicast bounce). No creatures: this is the wave's point — every
 faction's ANSWERS, priced on the curve the rework set (card-design.md
 1.8), born at it. Laurel is one hundred and seven.
@@ -63,3 +62,25 @@ bone white, rusted bronze, cold moonlight, witchfire green.
 | 12 | `7b6754b3-63b1-423d-ab00-eb294467989b.webp` | The Witchfire Column (Dark Legion) | a single still column of green witchfire stands on a moor hummock, neat scorched circle below, motes rising toward a green moon; strike flavour. |
 | 13 | `575fccc5-dbd5-4361-9681-39172aacd8e1.webp` | The Rust Wind (Dark Legion) | an orange spore wind crosses racks of parade shields and cuirasses, fresh rust blooming behind it, clean racks still waiting far right; artifact-hate flavour. |
 | 14 | `0e5317d8-99e2-4d9e-a441-92e7222d6081.webp` | The Hollow Muster (Dark Legion) | rectangular earth beds breathe along glowing green seams before the muster arrives, stones trembling off the mounds, mist in furrows; army-return flavour. |
+
+## The reworks — the wave's riders (the same week)
+
+- **The Coral Verdict** takes the mass rite: Freeze target creature. /
+  Multicast (the Second Summons' convention; PR #8).
+- **The Signal Fires** files to Spell and answers for the defender now —
+  the beacon chain wakes the wall and wards the watchman: Your castle
+  gains 2 defence. / Shield target creature. (was the overrun boon).
+- **The Witchfire Column** holds what it touches — Freeze target
+  creature. / Multicast, at the family's 4 slot (was 3 damage).
+- **The Dust of March** joins the defender's slot — the Iron Testudo's
+  twin: Your castle gains 1 defence. / Shield target creature., at 2
+  (was the attacker's Shield alone at 1).
+- **The Sanctuary Dome** covers the court itself: Your castle gains 1
+  defence., at 1 (was the +1/+1 aura) — the wave's one enchantment is
+  the Purple Veil now.
+- **The Warding Rite** files to Spell and keeps its one ward (Shield,
+  at 1) — the cheapest answer in the set.
+- **The Bone Palisade** (wave six, riding this pass) files to Spell:
+  Your castle gains 2 defence., at 2 — the camp's day-wall, the
+  Hollow Decree's cheap twin. The wave files to no enchantment at
+  all.
