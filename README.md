@@ -11,8 +11,8 @@ plain copying — docs/SET-REPOS.md).
 
 | | |
 | --- | --- |
-| <a href="docs/laurel.pdf"><img src="docs/pages/laurel-1.jpg" alt="Laurel: the cover — all 79 cards, print-ready" width="420"></a> | **[The PDF](docs/laurel.pdf)** — every card, twelve to a page, print-ready. Every page is also a picture in [`docs/pages/`](docs/pages). |
-| <img src="docs/pages/laurel-2.jpg" width="255"> <img src="docs/pages/laurel-3.jpg" width="255"> <img src="docs/pages/laurel-4.jpg" width="255"> | The first grids — every card in set order. Find one by name in [CARDS.md](CARDS.md). |
+| <a href="docs/laurel.pdf"><img src="docs/pages/laurel-1.jpg?v=2" alt="Laurel: the cover — all 79 cards, print-ready" width="420"></a> | **[The PDF](docs/laurel.pdf)** — every card, twelve to a page, print-ready. Every page is also a picture in [`docs/pages/`](docs/pages). |
+| <img src="docs/pages/laurel-2.jpg?v=2" width="255"> <img src="docs/pages/laurel-3.jpg?v=2" width="255"> <img src="docs/pages/laurel-4.jpg?v=2" width="255"> | The first grids — every card in set order. Find one by name in [CARDS.md](CARDS.md). |
 
 ## Make a card
 
