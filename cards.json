@@ -2024,8 +2024,8 @@
     "loyalty": 1,
     "attack": "1",
     "defense": "1",
-    "ruleText": "Charge.",
-    "flavorText": "The pigeons carry the gossip. The runner carries the truth.",
+    "ruleText": "Charge.\nBreach: Deal 1 damage to the enemy castle.",
+    "flavorText": "The pigeons carry the gossip. The runner carries the point.",
     "artist": "",
     "artworkLicensor": ""
   },
@@ -2267,8 +2267,8 @@
     "loyalty": 1,
     "attack": "2",
     "defense": "1",
-    "ruleText": "",
-    "flavorText": "The cuirass was never his size. The duty is.",
+    "ruleText": "Fatigue.",
+    "flavorText": "The cuirass was never his size. The first day is spent buckling it on.",
     "artist": "",
     "artworkLicensor": ""
   },

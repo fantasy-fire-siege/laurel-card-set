@@ -18,12 +18,14 @@ to `art/<guid>.webp` and kept in `originals/`. The faces printed with
 once over the wave, after the landing.
 
 The delivery's notes carried design briefs — filed to the grammar:
-the "cheap haste" pair takes CHARGE (the Roof Runner, the Bubble
-Courier — hers at the slot's top, 2/1); the "1/1 fliers" take FLYING (the Forum Sparrow, the Bramble
+the "cheap haste" pair takes CHARGE (the Roof Runner — with the
+Breach nip: every company swing delivers 1 to the castle — and the
+Bubble Courier, hers at the slot's top, 2/1); the "1/1 fliers" take FLYING (the Forum Sparrow, the Bramble
 Wren, the Ember Wisp); the scouts and darters take INFILTRATE (the
 Whistle Scout, the Fry Skirmisher, the Moss Sprite); the "vanilla
-beaters" stay plain (the Pack Mule and the Antler Fawn at 2, the Bone
-Pip at 1); the token banner and the token rat take the token shape
+beaters" stay plain (the Pack Mule and the Antler Fawn at 2), and
+the Bone Pip's oversized cuirass buys its extra point with FATIGUE —
+2/1, the first day spent buckling it on; the token banner and the token rat take the token shape
 (the Anemone Keeper's Arrival, the Grave Rat's Fallen — the Shrimp and
 the Rat join the board); the pinger takes the nip (the Sling Brat's
 Use: 1 damage to the enemy castle, at 1 — Hill Slinger's shape a mana
