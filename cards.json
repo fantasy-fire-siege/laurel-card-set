@@ -2082,8 +2082,8 @@
     "loyalty": 1,
     "attack": "1",
     "defense": "1",
-    "ruleText": "Arrival: Your castle gains 1 defence.",
-    "flavorText": "The fire does not hurry. Neither does it stop.",
+    "ruleText": "Focussed strike.\nArrival: Deal 1 damage to the enemy castle.",
+    "flavorText": "The fire does not hurry. Neither does it stop. It cannot be turned aside.",
     "artist": "",
     "artworkLicensor": ""
   },

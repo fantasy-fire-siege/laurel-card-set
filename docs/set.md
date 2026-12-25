@@ -196,8 +196,10 @@ dress; each answers in its own way):
   Scout, the Fry Skirmisher, the Moss Sprite — Infiltrate), the
   beaters (the Pack Mule, the Antler Fawn, the Bone Pip), and the
   small machinery of a summer interregnum: the Sling Brat's nip, the
-  Torch Bearer's lamp on the wall, the Anemone Keeper's shrimp banner,
-  the Grave Rat's last rat.
+  Torch Bearer's unpreventable first flame (Focussed strike beside the
+  Arrival's strike at the enemy castle — the wall-gain was dead in an
+  attacker's hand), the Anemone Keeper's shrimp banner, the Grave
+  Rat's last rat.
 
 - **The senate answers in order** — the count (the Wax Tablets) and
   the VETO (the Voice of Veto — the edict, the attacker's weakest
