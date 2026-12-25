@@ -48,3 +48,12 @@ bone white, rusted bronze, cold moonlight, witchfire green.
 | 11 | `d423c5ce-1e82-4139-aaa1-17a54c2b1c62.webp` | The Migrating Herds (Gaian) | Herds of stags crossing a misty green valley at dawn in long files, leaning standing stones in the tall grass, breath steaming, the herd stretching to the horizon. Gaian palette. |
 | 12 | `bc010f06-77ef-493a-a427-3684d8e43140.webp` | The Second Grave (Dark Legion) | A skeleton legionary in rusted bronze kneeling at a second grave marker in a moonlit marching camp, helmet beside the mound, cold blue moonlight and one witchfire lantern. Dark Legion palette. |
 | 13 | `92430c9f-58ac-4945-9a89-937adf43a973.webp` | The Hollow Decree (Dark Legion, rare) | A city wall at night manned by a garrison of skeletons in rusted bronze, a long decree scroll nailed to the stone beside a green witchfire brazier, a green-tinged moon over the battlements. Dark Legion palette. |
+
+## The rework — the Harbour Bells, the defender hybrid
+
+The Bells rang for one week only (the token is the attacker's; a
+defending week found no use in them — `siegeNoUse`). They ring both
+ways now, the Narrow Strait's pattern: **Put a 1/1 Seafolk token onto
+your board. / Your castle gains 1 defence.** — one bell calls the
+muster, one warns the watch. Cost and rarity stand (2, common); the
+face re-printed, PRINT_EDITION rides.
