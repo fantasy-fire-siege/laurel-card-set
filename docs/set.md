@@ -13,11 +13,12 @@ the game's copy lives in its git history. Grows with the waves.)
 
 **Laurel** (`laurel`) is a set that stands alone, like every set: its
 pool is its own cards and nothing else. Rome (docs/FACTIONS.md holds
-the factions' canon — this set is its first full dress): ninety-three
+the factions' canon — this set is its first full dress): one hundred and seven
 cards are in (the set repository's `cards.json`) — the thirty-six of
 the opening delivery, the Empty Throne's three, wave three's thirteen,
 wave four's fourteen (the delivery), wave five's thirteen (the
-mechanics wave), and wave six's fourteen (the siege wave) — a full
+mechanics wave), wave six's fourteen (the siege wave), and wave
+seven's fourteen (the answer wave) — a full
 spread of the five factions. Every artwork arrived with its card and
 is printed (`art/`, kept with the prompts in `originals/`;
 `manifest_wave1.md` — the delivery CSVs brought in per
@@ -169,6 +170,21 @@ dress; each answers in its own way):
   in duty — the Bone Palisade, and the **Shield of the Ninth** (rare —
   the lost legion's last shield, planted upright in the barrow; it
   never fell).
+- **Wave seven — the answer wave.** Fourteen more
+  (`manifest_wave7.md`), and not a creature among them: every
+  faction's ANSWERS, born at the curve the rework set. The empire
+  reads them out — the Burning Edict unwrites a small creature, the
+  **Census Wind** (rare) carries the roll's pages home and takes the
+  host with it (the multicast bounce), the Purple Veil seals a gate
+  floor to crown. The legions answer in the air and on the road — the
+  Iron Rain on everything, the Dust of March over a passing column,
+  the Signal Fires' overrun on the beacon chain. The harbour answers
+  in the water — the Undertow Pull takes every attacker down at once,
+  the Pearl Storm spends the ransom, the Coral Verdict encases. The
+  frontier answers in green — the Green Awakening wakes the host, the
+  Root Snares knot the path. The dead answer in fire — the Witchfire
+  Column, the Rust Wind over the parade racks, and the Hollow Muster,
+  whose beds breathe and whose count is short no longer.
 
 - **The senate answers in order** — the count (the Wax Tablets) and
   the VETO (the Voice of Veto — the edict, the attacker's weakest
@@ -185,7 +201,9 @@ dress; each answers in its own way):
   the Legion; wave five the Second Summons and the Mist Messenger (the
   draw is scarce — a card that draws prices in the rare slot); wave
   six the Shield of the Ninth (a thing canonically scarce — the lost
-  legion's last shield). Everything else prices on the curve.
+  legion's last shield); wave seven the Census Wind (the mass rite's
+  wind — the multicast bounce, a big turn's play). Everything else
+  prices on the curve.
 - **The cities took the bonus variants their faction did not hold** —
   the pool's cities already hold every bonus line in some variant,
   and no two cities of a faction share one: the Shadowed Throne taxes
@@ -204,10 +222,18 @@ dress; each answers in its own way):
 - **Where the story goes next** — seeds, not cards: whether the omen
   birds ever say no; what the embassy brought back besides its honor
   guards; how far north the vote pile has to lean; and the roll's
-  arithmetic — the night the congregation outnumbers the living. Wave
-  six armed the living for that night; the night itself is not here
-  yet. The section grows with the waves.
+  arithmetic — the night the congregation outnumbers the living. Waves
+  six and seven armed the living for it — and the muster's count is
+  short no longer; the night itself is not here yet. The
+  section grows with the waves.
 
+
+**The +0/+X rework** (the same pass as wave seven): the lasting
+pure-toughness auras and equipments were priced right and did nothing
+— they take a point of attack now. The Pearl Bulwark (+1/+2), the
+Sanctuary Dome (+1/+1), the Purple Veil (+1/+3), the Consular Shield
+(+1/+2), and the Shield of the Ninth, whose one old spear-scar speaks:
++1/+1 and deadly. The faces re-print; PRINT_EDITION rides.
 
 **The curve rework — the creatures move down a mana** (the game's
 card-design.md rule 1.8): more 1-2 drops, the 4-slot the exception,
