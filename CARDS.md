@@ -63,7 +63,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Root Network](print/laurel/7260e3d9-bf29-4eec-a1f4-592fbb7de3ba.webp) | Gaian | Event | 3 | — | uncommon |
 | [The Rookery Vote](print/laurel/c06041ed-41bc-4a85-bc13-bae980c7020f.webp) | Gaian | Enchantment | 3 | — | uncommon |
 | [The Root-Prison](print/laurel/88a516b0-24fb-4359-b7a3-8f641864523c.webp) | Gaian | Enchantment | 2 | — | common |
-| [Nereia, the Drowned Capital](print/laurel/c72de0a2-2848-42a8-aeb8-28071c928433.webp) | House of Nobles | City | — | wall 8 | uncommon |
+| [Nereia, the Drowned Capital](print/laurel/c72de0a2-2848-42a8-aeb8-28071c928433.webp) | House of Nobles | City | — | wall 7 | uncommon |
 | [The Drowned Forum](print/laurel/8032d848-e307-4b2a-b2b7-04bf2701cf3b.webp) | House of Nobles | City | — | wall 7 | uncommon |
 | [The Pearl Court](print/laurel/99967fc0-8e0a-442d-b2d0-6830bf0211f7.webp) | House of Nobles | City | — | wall 6 | uncommon |
 | [The Tide Gate](print/laurel/8cb72d39-c1b5-420d-89b2-4ac8d4248ebd.webp) | House of Nobles | City | — | wall 6 | uncommon |

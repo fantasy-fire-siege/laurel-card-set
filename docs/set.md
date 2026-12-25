@@ -213,7 +213,9 @@ dress; each answers in its own way):
   the throne rules thin), the Eternal Forum raises 2 at each dusk,
   the Pearl Court admits at most 2 attackers, the Drowned Forum raises
   2 at each dusk, Nereia's defence spells strike 1 harder, the Nine
-  Gates burn 3 into whatever lands on them. Wave four gave the
+  Gates burn 2 into whatever lands on them (the tuning pass: 3 was
+  heavy — the cities price low walls for their lines, and 3 was a
+  wall's worth by itself). Wave four gave the
   frontier its second: the Standing Vote raises 2 at each dusk (the
   pile grows — the raise the Gaian did not hold). Wave six went
   further: the Old Rampart is the Empire's palisade (attack 2 or less
