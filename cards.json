@@ -891,8 +891,8 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "Put a 1/1 Seafolk token onto your board.",
-    "flavorText": "Three bells: the tide, the market, and the one nobody talks about. They ring together tonight.",
+    "ruleText": "Put a 1/1 Seafolk token onto your board.\nYour castle gains 1 defence.",
+    "flavorText": "One bell calls the muster. One warns the watch. The third — nobody talks about the third.",
     "artist": "",
     "artworkLicensor": ""
   },
