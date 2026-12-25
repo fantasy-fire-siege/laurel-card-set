@@ -120,7 +120,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Second Summons](print/laurel/9264ee1c-384c-4cc2-af10-9cba3332603d.webp) | Dark Legion | Event | 5 | — | rare |
 | [The Consular Shield](print/laurel/75b835e4-ed79-46cf-af75-4d58bd7814d8.webp) | Neutral | Relic — Equipment | 2 | — | uncommon |
 | [The Coral Diadem](print/laurel/a2c52ee9-394b-4f25-a14d-c47b7773a734.webp) | Neutral | Relic — Equipment | 3 | — | uncommon |
-| [The Dark Lantern](print/laurel/fdf79395-72b5-4dcb-9c4c-76f867f1c56a.webp) | Neutral | Relic | 3 | — | uncommon |
+| [The Dark Lantern](print/laurel/fdf79395-72b5-4dcb-9c4c-76f867f1c56a.webp) | Neutral | Relic | 2 | — | rare |
 | [The Gold Laureate](print/laurel/5a1710cf-c443-4177-8bc3-a5c627a2028c.webp) | Neutral | Relic | 4 | — | rare |
 | [The Heartwood Chalice](print/laurel/fbfd0410-e6a0-4b49-bac0-c7f318941d2d.webp) | Neutral | Relic | 3 | — | uncommon |
 | [The Legion's Pay Chest](print/laurel/393287d9-9cfc-4926-87e1-70560e4d61bf.webp) | Neutral | Relic | 2 | — | common |
