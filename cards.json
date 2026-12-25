@@ -27,11 +27,11 @@
     "subTypes": [
       "Aquilifer"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "2",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Arrival: Your host gets +1/+0 today.",
     "flavorText": "The eagle does not retreat. The column invents ways not to follow it.",
     "artist": "",
@@ -65,11 +65,11 @@
     "subTypes": [
       "Senator"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "2",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Arrival: Deal 2 damage to the enemy castle.",
     "flavorText": "Ninety minutes of rhetoric, and the crowd outside found two courses of the wall had come loose.",
     "artist": "",
@@ -178,10 +178,10 @@
     "subTypes": [
       "Chieftain"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "uncommon",
     "loyalty": 1,
-    "attack": "2",
+    "attack": "1",
     "defense": "2",
     "ruleText": "Arrival: Put a +1/+1 counter on me.",
     "flavorText": "Gold at the throat, wolf at the shoulders. The hill country knows its king.",
@@ -198,11 +198,11 @@
     "subTypes": [
       "Skeleton"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "2",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Swarm.",
     "flavorText": "The roll still says eighty. Six of them intend to prove it.",
     "artist": "",
@@ -258,10 +258,10 @@
     "subTypes": [
       "Centurion"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "uncommon",
     "loyalty": 1,
-    "attack": "2",
+    "attack": "1",
     "defense": "2",
     "ruleText": "Breach: Deal 1 damage to the enemy castle.",
     "flavorText": "The road behind him is ash. He calls that a map.",
@@ -335,11 +335,11 @@
       "Seafolk",
       "King"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "rare",
     "loyalty": 1,
     "attack": "3",
-    "defense": "4",
+    "defense": "3",
     "ruleText": "Arrival: Your host gets +1/+1 today.",
     "flavorText": "The throne grew to fit him, or he grew to fit it. The court does not ask.",
     "artist": "",
@@ -356,10 +356,10 @@
       "Seafolk",
       "Guard"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
-    "attack": "3",
+    "attack": "2",
     "defense": "3",
     "ruleText": "Bodyguard.",
     "flavorText": "He holds the gate. The thing above him holds the sky.",
@@ -376,11 +376,11 @@
     "subTypes": [
       "Stag"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "uncommon",
     "loyalty": 1,
-    "attack": "4",
-    "defense": "5",
+    "attack": "3",
+    "defense": "3",
     "ruleText": "Wounded: Put a +1/+1 counter on me.",
     "flavorText": "Moss on the antlers, fog on the ground. The forest holds its breath when he passes.",
     "artist": "",
@@ -416,11 +416,11 @@
     "subTypes": [
       "Skeleton"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "3",
-    "defense": "4",
+    "defense": "3",
     "ruleText": "Arrival: Put two 1/1 Skeleton tokens onto your board.",
     "flavorText": "The column does not hurry. The storm keeps pace out of respect.",
     "artist": "",
@@ -436,10 +436,10 @@
     "subTypes": [
       "Skeleton"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
-    "attack": "3",
+    "attack": "2",
     "defense": "3",
     "ruleText": "Once: Return target fallen creature to the board.",
     "flavorText": "He planted the standard on a hill of shields. The hill salutes.",
@@ -752,10 +752,10 @@
     "subTypes": [
       "Senator"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "common",
     "loyalty": 1,
-    "attack": "2",
+    "attack": "1",
     "defense": "2",
     "ruleText": "Arrival: Put a 1/1 Soldier token onto your board.",
     "flavorText": "Name, trade, next of kin — the empire writes you down before it writes you off.",
@@ -810,11 +810,11 @@
     "subTypes": [
       "Senator"
     ],
-    "cost": 6,
+    "cost": 5,
     "rarity": "rare",
     "loyalty": 1,
-    "attack": "5",
-    "defense": "5",
+    "attack": "3",
+    "defense": "4",
     "ruleText": "Arrival: Your host gets +2/+2 today.",
     "flavorText": "The title had been empty for a decade — which is why nobody argued when he picked it up.",
     "artist": "",
@@ -868,10 +868,10 @@
     "subTypes": [
       "Legionary"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
-    "attack": "3",
+    "attack": "2",
     "defense": "2",
     "ruleText": "Overrun.",
     "flavorText": "The eagle goes first. Whatever stands in the lane is an accounting problem.",
@@ -926,11 +926,11 @@
     "subTypes": [
       "Treant"
     ],
-    "cost": 5,
+    "cost": 4,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "3",
-    "defense": "6",
+    "defense": "3",
     "ruleText": "Arrival: Put a +1/+1 counter on me.",
     "flavorText": "It was old when the empire was a river crossing. It has grown patient since.",
     "artist": "",
@@ -964,10 +964,10 @@
     "subTypes": [
       "Skeleton"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "common",
     "loyalty": 1,
-    "attack": "2",
+    "attack": "1",
     "defense": "2",
     "ruleText": "Fallen: Put a 1/1 Skeleton token onto your board.",
     "flavorText": "Every soldier of the century is buried twice: once for the living, once for the roll.",
@@ -1024,11 +1024,11 @@
     "subTypes": [
       "Accuser"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "2",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Arrival: The attacker's weakest creature dies.",
     "flavorText": "She shows the tablet blank. The magistrate fills it in himself, and that is the evidence.",
     "artist": "",
@@ -1100,11 +1100,11 @@
     "subTypes": [
       "Clerk"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "1",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Arrival: Put two 1/1 Soldier tokens onto your board.",
     "flavorText": "Ten ranks stand in the mist. The scroll will find their names by dawn.",
     "artist": "",
@@ -1120,11 +1120,11 @@
     "subTypes": [
       "Envoy"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "2",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Arrival: Put two 1/1 Seafolk tokens onto your board.",
     "flavorText": "He went down to negotiate with the drowned court. The court sent back three of him.",
     "artist": "",
@@ -1197,10 +1197,10 @@
     "subTypes": [
       "Stag"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "rare",
     "loyalty": 1,
-    "attack": "2",
+    "attack": "1",
     "defense": "2",
     "ruleText": "Arrival: Draw one random card from your faction's pool.",
     "flavorText": "The bundle is a leaf. What it says depends on who is asking.",
@@ -1235,11 +1235,11 @@
     "subTypes": [
       "Skeleton"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "1",
-    "defense": "4",
+    "defense": "3",
     "ruleText": "Swarm.\nFallen: Put a 1/1 Skeleton token onto your board.",
     "flavorText": "Rows of nine, and the count is still short. The census never closes.",
     "artist": "",
@@ -1295,10 +1295,10 @@
       "Merfolk",
       "Fencer"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "uncommon",
     "loyalty": 1,
-    "attack": "2",
+    "attack": "1",
     "defense": "2",
     "ruleText": "Flow.",
     "flavorText": "He fences the current. The current loses on purpose, twice a day.",
@@ -1316,11 +1316,11 @@
       "Merfolk",
       "Singer"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "2",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Flow.",
     "flavorText": "Every verse the court casts, her voice carries further.",
     "artist": "",
@@ -1336,11 +1336,11 @@
     "subTypes": [
       "Herald"
     ],
-    "cost": 3,
+    "cost": 2,
     "rarity": "common",
     "loyalty": 1,
     "attack": "1",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Flow.",
     "flavorText": "He reads the day's decrees aloud, and the crowd stands taller with each one.",
     "artist": "",
@@ -1356,11 +1356,11 @@
     "subTypes": [
       "Legionary"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "uncommon",
     "loyalty": 1,
     "attack": "2",
-    "defense": "3",
+    "defense": "2",
     "ruleText": "Flow.",
     "flavorText": "Every order from the hill tightens the ranks one shield further.",
     "artist": "",
@@ -1576,11 +1576,11 @@
     "subTypes": [
       "Legionary"
     ],
-    "cost": 4,
+    "cost": 3,
     "rarity": "common",
     "loyalty": 1,
     "attack": "2",
-    "defense": "5",
+    "defense": "4",
     "ruleText": "Bodyguard.",
     "flavorText": "Shields at the close. The drill holds the roof, and the roof holds the day.",
     "artist": "",

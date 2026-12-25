@@ -9,13 +9,13 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Eternal Forum](print/laurel/ec9dd2b3-3559-4992-9469-75991b8c0d76.webp) | The Empire | City | — | wall 6 | uncommon |
 | [The Old Rampart](print/laurel/5e99cbd4-d7a5-4425-bdbc-319a0695a2c2.webp) | The Empire | City | — | wall 5 | uncommon |
 | [The Shadowed Throne](print/laurel/3984d8fb-6032-45f7-a989-ac7d39a5b6ab.webp) | The Empire | City | — | wall 5 | uncommon |
-| [The Forum's Reader](print/laurel/ee86533f-d6ca-4139-b53e-69342ee733d3.webp) | The Empire | Creature — Herald | 3 | 1/3 | common |
-| [The Last Consul](print/laurel/bce098d7-3748-4ff0-bc22-36d9974f9d04.webp) | The Empire | Creature — Senator | 6 | 5/5 | rare |
+| [The Forum's Reader](print/laurel/ee86533f-d6ca-4139-b53e-69342ee733d3.webp) | The Empire | Creature — Herald | 2 | 1/2 | common |
+| [The Last Consul](print/laurel/bce098d7-3748-4ff0-bc22-36d9974f9d04.webp) | The Empire | Creature — Senator | 5 | 3/4 | rare |
 | [The Midnight Senator](print/laurel/39dd4dfe-ad8c-4fcf-9c9e-9b373adc73c8.webp) | The Empire | Creature — Senator | 2 | 1/2 | common |
 | [The Omen Birds](print/laurel/96e92d39-ee34-4f6d-90fb-339e5eabbd67.webp) | The Empire | Creature — Augur | 3 | 1/3 | uncommon |
-| [The Recruiting Sergeant](print/laurel/e1dae67e-76db-40a1-91df-9dd0cc56ce29.webp) | The Empire | Creature — Senator | 3 | 2/2 | common |
-| [The Senator's Address](print/laurel/c71e3fb6-6a45-47d3-b897-2d0c4907bfc8.webp) | The Empire | Creature — Senator | 3 | 2/3 | uncommon |
-| [The Silent Accuser](print/laurel/9648bc22-1313-4165-8ec8-6280c3033c34.webp) | The Empire | Creature — Accuser | 4 | 2/3 | uncommon |
+| [The Recruiting Sergeant](print/laurel/e1dae67e-76db-40a1-91df-9dd0cc56ce29.webp) | The Empire | Creature — Senator | 2 | 1/2 | common |
+| [The Senator's Address](print/laurel/c71e3fb6-6a45-47d3-b897-2d0c4907bfc8.webp) | The Empire | Creature — Senator | 2 | 2/2 | uncommon |
+| [The Silent Accuser](print/laurel/9648bc22-1313-4165-8ec8-6280c3033c34.webp) | The Empire | Creature — Accuser | 3 | 2/2 | uncommon |
 | [The Empty Throne](print/laurel/2a21bb4b-8cc3-4f03-8834-3a0c45514531.webp) | The Empire | Spell — Legendary Effect | 4 | — | rare |
 | [The Paved Roads](print/laurel/6fc18c8b-1833-412e-a479-024aed42b96d.webp) | The Empire | Spell — Legendary Effect | 2 | — | uncommon |
 | [The Voice of Veto](print/laurel/75c4759b-a2f3-4dd8-a9a7-e55b33d3cdcb.webp) | The Empire | Spell | 3 | — | uncommon |
@@ -26,15 +26,15 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Wax Tablets](print/laurel/cb70d8d4-c95c-475a-987c-6b273d76dfbd.webp) | The Empire | Event | 2 | — | common |
 | [The Dream of the City](print/laurel/e5a9c1d7-3d01-4b72-9ba8-24077c1d5d53.webp) | The Empire | Enchantment | 2 | — | common |
 | [The Governor's Writ](print/laurel/1ecdc60c-f653-45b4-8e11-9b7d86644b1a.webp) | The Empire | Enchantment | 4 | — | common |
-| [The Ash Road](print/laurel/d79a4cc0-7879-467c-8ee1-af8f4c3f03b3.webp) | Red Banner | Creature — Centurion | 3 | 2/2 | uncommon |
+| [The Ash Road](print/laurel/d79a4cc0-7879-467c-8ee1-af8f4c3f03b3.webp) | Red Banner | Creature — Centurion | 2 | 1/2 | uncommon |
 | [The Centurion's Vigil](print/laurel/9518cb0d-670d-41c6-95cb-c10032a47338.webp) | Red Banner | Creature — Centurion | 3 | 2/3 | uncommon |
-| [The Charging Standard](print/laurel/f0334eb1-d0b3-4568-9240-7d3dca146b90.webp) | Red Banner | Creature — Legionary | 4 | 3/2 | uncommon |
-| [The Drilled Column](print/laurel/315c8b46-19da-4f47-a8c8-bde89fdb2be8.webp) | Red Banner | Creature — Legionary | 4 | 2/3 | uncommon |
-| [The Eagle Bearer](print/laurel/ea3863e5-ee10-4eef-8f48-4e5bf59a131b.webp) | Red Banner | Creature — Aquilifer | 3 | 2/3 | uncommon |
-| [The Muster Scroll](print/laurel/81871be2-fc63-4634-8556-63ff1c9f0579.webp) | Red Banner | Creature — Clerk | 4 | 1/3 | uncommon |
+| [The Charging Standard](print/laurel/f0334eb1-d0b3-4568-9240-7d3dca146b90.webp) | Red Banner | Creature — Legionary | 3 | 2/2 | uncommon |
+| [The Drilled Column](print/laurel/315c8b46-19da-4f47-a8c8-bde89fdb2be8.webp) | Red Banner | Creature — Legionary | 3 | 2/2 | uncommon |
+| [The Eagle Bearer](print/laurel/ea3863e5-ee10-4eef-8f48-4e5bf59a131b.webp) | Red Banner | Creature — Aquilifer | 2 | 2/2 | uncommon |
+| [The Muster Scroll](print/laurel/81871be2-fc63-4634-8556-63ff1c9f0579.webp) | Red Banner | Creature — Clerk | 3 | 1/2 | uncommon |
 | [The Night Watch](print/laurel/3f875b08-8bc7-4e31-893d-bddb74395895.webp) | Red Banner | Creature — Sentry | 1 | 1/1 | common |
 | [The Sleepless Watch](print/laurel/d7845f82-3ba7-4127-9baf-9d2d6816e3af.webp) | Red Banner | Creature — Sentinel | 2 | 1/2 | common |
-| [The Testudo Close](print/laurel/34d45954-274c-4fef-b3e6-0dc8d8fb6390.webp) | Red Banner | Creature — Legionary | 4 | 2/5 | common |
+| [The Testudo Close](print/laurel/34d45954-274c-4fef-b3e6-0dc8d8fb6390.webp) | Red Banner | Creature — Legionary | 3 | 2/4 | common |
 | [The Wall of Shields](print/laurel/f79954ad-3c4f-4ed9-a872-ef12cfff12a2.webp) | Red Banner | Creature — Legionary | 3 | 1/4 | common |
 | [Break the Gate](print/laurel/36b473f8-4bec-4d4c-b7da-0e9d9b5b4b59.webp) | Red Banner | Spell | 3 | — | common |
 | [The Covered Ford](print/laurel/8ac2baf7-3437-48d6-83f3-90f8567825a7.webp) | Red Banner | Spell | 3 | — | common |
@@ -44,11 +44,11 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Uneasy Truce](print/laurel/5c99b0f1-3f30-41dc-ac51-93db39f11160.webp) | Red Banner | Enchantment | 3 | — | uncommon |
 | [The Rootfast Stones](print/laurel/63a6ea8b-42b2-4fae-91e3-c77acdf075b0.webp) | Gaian | City | — | wall 6 | uncommon |
 | [The Standing Vote](print/laurel/1b1d1900-a8e4-457e-bb74-504c89acbe2d.webp) | Gaian | City | — | wall 6 | uncommon |
-| [The Antler Whisper](print/laurel/4ba821aa-fbfd-4513-9709-d00e7f5f38f2.webp) | Gaian | Creature — Stag | 5 | 4/5 | uncommon |
+| [The Antler Whisper](print/laurel/4ba821aa-fbfd-4513-9709-d00e7f5f38f2.webp) | Gaian | Creature — Stag | 4 | 3/3 | uncommon |
 | [The Bramble Gate](print/laurel/5002b636-9772-462f-b44c-e97dc5013073.webp) | Gaian | Creature — Hedge | 3 | 0/4 | common |
-| [The Chieftain's Torc](print/laurel/9c113c7c-0e4a-431e-942c-ca3d7cb46ea7.webp) | Gaian | Creature — Chieftain | 3 | 2/2 | uncommon |
-| [The Elder Grove](print/laurel/f46b21c3-674b-434d-a559-e4f7a32f1c6a.webp) | Gaian | Creature — Treant | 5 | 3/6 | uncommon |
-| [The Mist Messenger](print/laurel/044893bb-6740-4977-ab81-b37b7fe8d880.webp) | Gaian | Creature — Stag | 3 | 2/2 | rare |
+| [The Chieftain's Torc](print/laurel/9c113c7c-0e4a-431e-942c-ca3d7cb46ea7.webp) | Gaian | Creature — Chieftain | 2 | 1/2 | uncommon |
+| [The Elder Grove](print/laurel/f46b21c3-674b-434d-a559-e4f7a32f1c6a.webp) | Gaian | Creature — Treant | 4 | 3/3 | uncommon |
+| [The Mist Messenger](print/laurel/044893bb-6740-4977-ab81-b37b7fe8d880.webp) | Gaian | Creature — Stag | 2 | 1/2 | rare |
 | [The Raven Circle](print/laurel/4c419e2a-334b-4026-83fe-38e2743c496b.webp) | Gaian | Creature — Seer | 3 | 1/3 | uncommon |
 | [The Grove Council](print/laurel/bb634978-3ba8-41fd-9144-f38f1d1e3c34.webp) | Gaian | Event | 3 | — | uncommon |
 | [The Migrating Herds](print/laurel/d423c5ce-1e82-4139-aaa1-17a54c2b1c62.webp) | Gaian | Event | 3 | — | common |
@@ -59,15 +59,15 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Drowned Forum](print/laurel/8032d848-e307-4b2a-b2b7-04bf2701cf3b.webp) | House of Nobles | City | — | wall 7 | uncommon |
 | [The Pearl Court](print/laurel/99967fc0-8e0a-442d-b2d0-6830bf0211f7.webp) | House of Nobles | City | — | wall 6 | uncommon |
 | [The Tide Gate](print/laurel/8cb72d39-c1b5-420d-89b2-4ac8d4248ebd.webp) | House of Nobles | City | — | wall 6 | uncommon |
-| [The Coral Duelist](print/laurel/bd2bd72e-6aed-4af8-aa56-4499065f3268.webp) | House of Nobles | Creature — Merfolk Fencer | 3 | 2/2 | uncommon |
-| [The Coral Throne](print/laurel/18687d29-7205-4f25-842a-bc7af8c12999.webp) | House of Nobles | Creature — Seafolk King | 5 | 3/4 | rare |
-| [The Embassy Below](print/laurel/095412c4-5cf3-4cb4-964d-23a432791354.webp) | House of Nobles | Creature — Envoy | 4 | 2/3 | uncommon |
+| [The Coral Duelist](print/laurel/bd2bd72e-6aed-4af8-aa56-4499065f3268.webp) | House of Nobles | Creature — Merfolk Fencer | 2 | 1/2 | uncommon |
+| [The Coral Throne](print/laurel/18687d29-7205-4f25-842a-bc7af8c12999.webp) | House of Nobles | Creature — Seafolk King | 4 | 3/3 | rare |
+| [The Embassy Below](print/laurel/095412c4-5cf3-4cb4-964d-23a432791354.webp) | House of Nobles | Creature — Envoy | 3 | 2/2 | uncommon |
 | [The Envoy at the Quay](print/laurel/42298707-7ff3-4cad-8c60-f2f48d017c10.webp) | House of Nobles | Creature — Seafolk Envoy | 2 | 1/2 | common |
 | [The Nurse of the Shoal](print/laurel/f2457931-ef43-4377-b4c6-c776891c1188.webp) | House of Nobles | Creature — Seafolk Healer | 3 | 1/2 | uncommon |
-| [The Pearl Chorister](print/laurel/b0cc8e22-c1bd-45ed-8e81-95540ce2223a.webp) | House of Nobles | Creature — Merfolk Singer | 4 | 2/3 | uncommon |
+| [The Pearl Chorister](print/laurel/b0cc8e22-c1bd-45ed-8e81-95540ce2223a.webp) | House of Nobles | Creature — Merfolk Singer | 3 | 2/2 | uncommon |
 | [The Salt Oracle](print/laurel/3785e74f-de3c-4d01-90f6-9466e6657b94.webp) | House of Nobles | Creature — Merfolk Oracle | 3 | 1/3 | uncommon |
 | [The Tide's Apprentice](print/laurel/843f2625-2dd8-40cd-a998-2ce23dbce5cb.webp) | House of Nobles | Creature — Merfolk Student | 2 | 1/2 | common |
-| [The Trident of the Deep](print/laurel/c8d92385-2cdc-4859-a66d-0afabbf19f3e.webp) | House of Nobles | Creature — Seafolk Guard | 4 | 3/3 | uncommon |
+| [The Trident of the Deep](print/laurel/c8d92385-2cdc-4859-a66d-0afabbf19f3e.webp) | House of Nobles | Creature — Seafolk Guard | 3 | 2/3 | uncommon |
 | [The Pulling Deep](print/laurel/91e42ab0-6b7f-451f-9788-bb0085c3c7ee.webp) | House of Nobles | Spell | 2 | — | uncommon |
 | [The Harbour Bells](print/laurel/23f56be7-2d0f-43de-b9f1-656f33b65c09.webp) | House of Nobles | Event | 2 | — | common |
 | [The Riptide Verdict](print/laurel/dad3eee3-300f-4320-81b6-62b7f8289af7.webp) | House of Nobles | Event | 4 | — | uncommon |
@@ -76,13 +76,13 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Pearl Bulwark](print/laurel/781deb60-2317-4041-ace8-ec78f14f48c2.webp) | House of Nobles | Enchantment | 2 | — | common |
 | [The Sanctuary Dome](print/laurel/853d32df-4dc3-4009-ad3c-014a7e2fc9a4.webp) | House of Nobles | Enchantment | 1 | — | common |
 | [The Nine Gates Below](print/laurel/225f24f5-c5da-46ca-9334-494bb9c98ebc.webp) | Dark Legion | City | — | wall 6 | uncommon |
-| [The Bone Standard](print/laurel/0a3c24b9-1393-429f-9272-d3c463f736e6.webp) | Dark Legion | Creature — Skeleton | 4 | 3/3 | uncommon |
-| [The Census of Bone](print/laurel/5d1a05fc-c3b5-448d-9910-0b799e60b459.webp) | Dark Legion | Creature — Skeleton | 4 | 1/4 | uncommon |
-| [The Dead March](print/laurel/9637e5a8-223e-4f50-9d4f-779e04b8336b.webp) | Dark Legion | Creature — Skeleton | 5 | 3/4 | uncommon |
+| [The Bone Standard](print/laurel/0a3c24b9-1393-429f-9272-d3c463f736e6.webp) | Dark Legion | Creature — Skeleton | 3 | 2/3 | uncommon |
+| [The Census of Bone](print/laurel/5d1a05fc-c3b5-448d-9910-0b799e60b459.webp) | Dark Legion | Creature — Skeleton | 3 | 1/3 | uncommon |
+| [The Dead March](print/laurel/9637e5a8-223e-4f50-9d4f-779e04b8336b.webp) | Dark Legion | Creature — Skeleton | 4 | 3/3 | uncommon |
 | [The Emperor's Debt](print/laurel/ef16b250-fe09-44e7-8a0d-b1a99b8d8358.webp) | Dark Legion | Creature — Skeleton | 2 | 2/1 | common |
 | [The Messed Up God](print/laurel/d2bc987c-20fb-490a-a9a6-6c3c886ffe2f.webp) | Dark Legion | Creature — God | 5 | 4/5 | rare |
-| [The Rusted Century](print/laurel/c399a753-4ad8-412b-adf5-6138e25abec4.webp) | Dark Legion | Creature — Skeleton | 4 | 2/3 | uncommon |
-| [The Second Grave](print/laurel/bc010f06-77ef-493a-a427-3684d8e43140.webp) | Dark Legion | Creature — Skeleton | 3 | 2/2 | common |
+| [The Rusted Century](print/laurel/c399a753-4ad8-412b-adf5-6138e25abec4.webp) | Dark Legion | Creature — Skeleton | 3 | 2/2 | uncommon |
+| [The Second Grave](print/laurel/bc010f06-77ef-493a-a427-3684d8e43140.webp) | Dark Legion | Creature — Skeleton | 2 | 1/2 | common |
 | [The Standard Remembers](print/laurel/61aa548e-7b3c-4a11-aa53-85f7a343312c.webp) | Dark Legion | Creature — Skeleton | 2 | 1/2 | common |
 | [The Hollow Decree](print/laurel/92430c9f-58ac-4945-9a89-937adf43a973.webp) | Dark Legion | Spell — Legendary Effect | 4 | — | rare |
 | [The Pale Wind](print/laurel/6770b8b5-db38-4a81-8f36-2e9d37fa7ea5.webp) | Dark Legion | Spell | 3 | — | common |
