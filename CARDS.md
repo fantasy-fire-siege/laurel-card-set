@@ -20,7 +20,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Empty Throne](print/laurel/2a21bb4b-8cc3-4f03-8834-3a0c45514531.webp) | The Empire | Spell — Legendary Effect | 4 | — | rare |
 | [The Paved Roads](print/laurel/6fc18c8b-1833-412e-a479-024aed42b96d.webp) | The Empire | Spell — Legendary Effect | 2 | — | uncommon |
 | [The Voice of Veto](print/laurel/75c4759b-a2f3-4dd8-a9a7-e55b33d3cdcb.webp) | The Empire | Spell | 3 | — | uncommon |
-| [The Warding Rite](print/laurel/53e6c555-5070-4906-8616-4eeecd72892a.webp) | The Empire | Spell | 1 | — | common |
+| [The Warding Rite](print/laurel/53e6c555-5070-4906-8616-4eeecd72892a.webp) | The Empire | Spell | 2 | — | common |
 | [The Censor's Edict](print/laurel/0c967b40-cb58-4ae5-aad8-2b01de3c6341.webp) | The Empire | Event | 4 | — | uncommon |
 | [The Census Wind](print/laurel/011a3a0f-0fb2-4059-bf1c-856c8ec3daa8.webp) | The Empire | Event | 5 | — | rare |
 | [The Laurel Crown](print/laurel/feb928b3-24a3-4152-b607-33bf8251a135.webp) | The Empire | Event | 2 | — | uncommon |
@@ -79,7 +79,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Coral Verdict](print/laurel/9ca07c76-8d6b-40f0-a930-e77a55db6c03.webp) | House of Nobles | Spell | 3 | — | uncommon |
 | [The Pearl Storm](print/laurel/3151e2f7-12d4-49ff-b8f4-1a4042bc8fa5.webp) | House of Nobles | Spell | 2 | — | common |
 | [The Pulling Deep](print/laurel/91e42ab0-6b7f-451f-9788-bb0085c3c7ee.webp) | House of Nobles | Spell | 2 | — | uncommon |
-| [The Sanctuary Dome](print/laurel/853d32df-4dc3-4009-ad3c-014a7e2fc9a4.webp) | House of Nobles | Spell | 1 | — | common |
+| [The Sanctuary Dome](print/laurel/853d32df-4dc3-4009-ad3c-014a7e2fc9a4.webp) | House of Nobles | Spell | 2 | — | common |
 | [The Harbour Bells](print/laurel/23f56be7-2d0f-43de-b9f1-656f33b65c09.webp) | House of Nobles | Event | 2 | — | common |
 | [The Riptide Verdict](print/laurel/dad3eee3-300f-4320-81b6-62b7f8289af7.webp) | House of Nobles | Event | 4 | — | uncommon |
 | [The Tide's Advance](print/laurel/bb7892d2-978b-487d-8c77-fde051bac3cb.webp) | House of Nobles | Event | 1 | — | common |
