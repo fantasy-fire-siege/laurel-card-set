@@ -13,9 +13,9 @@ the game's copy lives in its git history. Grows with the waves.)
 
 **Laurel** (`laurel`) is a set that stands alone, like every set: its
 pool is its own cards and nothing else. Rome (docs/FACTIONS.md holds
-the factions' canon — this set is its first full dress): one hundred and twenty-two
-cards are in (the set repository's `cards.json`) — the thirty-six of
-the opening delivery, the Empty Throne's three, wave three's thirteen,
+the factions' canon — this set is its first full dress): one hundred and twenty-one
+cards are in (the set repository's `cards.json`) — the thirty-five of
+the opening delivery (the Pearl Court left, its artwork unusable), the Empty Throne's three, wave three's thirteen,
 wave four's fourteen (the delivery), wave five's thirteen (the
 mechanics wave), wave six's fourteen (the siege wave), wave
 seven's fourteen (the answer wave), and wave eight's fifteen (the
@@ -224,7 +224,7 @@ dress; each answers in its own way):
   and no two cities of a faction share one: the Shadowed Throne taxes
   the raid's first cast (2 more, on a wall of 5 — the wave-two nerf:
   the throne rules thin), the Eternal Forum raises 2 at each dusk,
-  the Pearl Court admits at most 2 attackers, the Drowned Forum raises
+  the Drowned Forum raises
   2 at each dusk, Nereia's defence spells strike 1 harder, the Nine
   Gates burn 2 into whatever lands on them (the tuning pass: 3 was
   heavy — the cities price low walls for their lines, and 3 was a

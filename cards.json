@@ -112,24 +112,6 @@
     "artworkLicensor": ""
   },
   {
-    "guid": "99967fc0-8e0a-442d-b2d0-6830bf0211f7",
-    "name": "The Pearl Court",
-    "faction": "houseOfNobles",
-    "type": "City",
-    "typeLine": "City",
-    "subType": "City",
-    "subTypes": [],
-    "cost": null,
-    "rarity": "uncommon",
-    "loyalty": 3,
-    "attack": null,
-    "defense": "6",
-    "ruleText": "At most 2 creatures hit your castle each day.",
-    "flavorText": "Marble under the harbour. The tides keep the minutes.",
-    "artist": "",
-    "artworkLicensor": ""
-  },
-  {
     "guid": "42298707-7ff3-4cad-8c60-f2f48d017c10",
     "name": "The Envoy at the Quay",
     "faction": "houseOfNobles",
