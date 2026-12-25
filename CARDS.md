@@ -102,7 +102,6 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Bone Standard](print/laurel/0a3c24b9-1393-429f-9272-d3c463f736e6.webp) | Dark Legion | Creature — Skeleton | 3 | 2/3 | uncommon |
 | [The Census of Bone](print/laurel/5d1a05fc-c3b5-448d-9910-0b799e60b459.webp) | Dark Legion | Creature — Skeleton | 3 | 1/3 | uncommon |
 | [The Dead March](print/laurel/9637e5a8-223e-4f50-9d4f-779e04b8336b.webp) | Dark Legion | Creature — Skeleton | 4 | 3/3 | uncommon |
-| [The Ember Wisp](print/laurel/b42f5d5d-d93b-4506-bc5f-b0c2195e5b90.webp) | Dark Legion | Creature — Wisp | 1 | 1/1 | common |
 | [The Emperor's Debt](print/laurel/ef16b250-fe09-44e7-8a0d-b1a99b8d8358.webp) | Dark Legion | Creature — Skeleton | 2 | 2/1 | common |
 | [The Grave Rat](print/laurel/57e3f82c-761e-42bb-bdd0-634405cc6964.webp) | Dark Legion | Creature — Rat | 1 | 1/1 | common |
 | [The Messed Up God](print/laurel/d2bc987c-20fb-490a-a9a6-6c3c886ffe2f.webp) | Dark Legion | Creature — God | 5 | 4/5 | rare |
@@ -110,6 +109,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Second Grave](print/laurel/bc010f06-77ef-493a-a427-3684d8e43140.webp) | Dark Legion | Creature — Skeleton | 2 | 1/2 | common |
 | [The Standard Remembers](print/laurel/61aa548e-7b3c-4a11-aa53-85f7a343312c.webp) | Dark Legion | Creature — Skeleton | 2 | 1/2 | common |
 | [The Bone Palisade](print/laurel/7c6bdb00-a83d-4373-82b8-c14330c986f1.webp) | Dark Legion | Spell | 2 | — | common |
+| [The Ember Wisp](print/laurel/b42f5d5d-d93b-4506-bc5f-b0c2195e5b90.webp) | Dark Legion | Spell | 1 | — | common |
 | [The Hollow Decree](print/laurel/92430c9f-58ac-4945-9a89-937adf43a973.webp) | Dark Legion | Spell — Legendary Effect | 4 | — | rare |
 | [The Pale Wind](print/laurel/6770b8b5-db38-4a81-8f36-2e9d37fa7ea5.webp) | Dark Legion | Spell | 3 | — | common |
 | [The Rust Wind](print/laurel/575fccc5-dbd5-4361-9681-39172aacd8e1.webp) | Dark Legion | Spell | 2 | — | common |
