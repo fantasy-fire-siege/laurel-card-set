@@ -92,3 +92,9 @@ fire, one vessel cracked — the drain, the refused spell's power
 siphoned into the caster's keeping, the debt landing at the next dawn.
 Same guid, art and PNG original copied, the face re-printed with
 `--card`; PRINT_EDITION rides.
+
+## The rider — the Seal raises its own
+
+The Seal's press raises SOLDIERS now (the legion's own troops, not the
+bare congregation): Use: Put two 1/1 Soldier tokens onto your board.
+The face re-printed; PRINT_EDITION rides.
