@@ -7,6 +7,13 @@ printed face (`print/`) — one folder, self-contained: the game plays it
 by being handed the folder (`pnpm vendor:sets` in the game checkout, or
 plain copying — docs/SET-REPOS.md).
 
+## What's inside
+
+| | |
+| --- | --- |
+| <a href="docs/laurel.pdf"><img src="docs/pages/laurel-1.jpg" alt="Laurel: the cover — all 79 cards, print-ready" width="420"></a> | **[The PDF](docs/laurel.pdf)** — every card, twelve to a page, print-ready. Every page is also a picture in [`docs/pages/`](docs/pages). |
+| <img src="docs/pages/laurel-2.jpg" width="255"> <img src="docs/pages/laurel-3.jpg" width="255"> <img src="docs/pages/laurel-4.jpg" width="255"> | The first grids — every card in set order. Find one by name in [CARDS.md](CARDS.md). |
+
 ## Make a card
 
 The tool is [card-pipeline](https://github.com/addiinnocent/card-pipeline):
