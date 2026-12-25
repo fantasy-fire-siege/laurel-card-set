@@ -13,16 +13,17 @@ the game's copy lives in its git history. Grows with the waves.)
 
 **Laurel** (`laurel`) is a set that stands alone, like every set: its
 pool is its own cards and nothing else. Rome (docs/FACTIONS.md holds
-the factions' canon — this set is its first full dress): one hundred and seven
+the factions' canon — this set is its first full dress): one hundred and twenty-two
 cards are in (the set repository's `cards.json`) — the thirty-six of
 the opening delivery, the Empty Throne's three, wave three's thirteen,
 wave four's fourteen (the delivery), wave five's thirteen (the
-mechanics wave), wave six's fourteen (the siege wave), and wave
-seven's fourteen (the answer wave) — a full
+mechanics wave), wave six's fourteen (the siege wave), wave
+seven's fourteen (the answer wave), and wave eight's fifteen (the
+hatchlings) — a full
 spread of the five factions. Every artwork arrived with its card and
 is printed (`art/`, kept with the prompts in `originals/`;
 `manifest_wave1.md` — the delivery CSVs brought in per
-`manifest_wave4.md` and `manifest_wave6.md`).
+`manifest_wave4.md`, `manifest_wave6.md` and `manifest_wave8.md`).
 
 **THE EMPTY THRONE — the set's background.** Nine years ago the last
 emperor died without an heir, and that night the Dark Lantern on the
@@ -187,6 +188,16 @@ dress; each answers in its own way):
   Column holding what it touches (multicast), the Rust Wind over the
   parade racks, and the Hollow Muster,
   whose beds breathe and whose count is short no longer.
+- **Wave eight — the hatchlings.** Fifteen more
+  (`manifest_wave8.md`), all creatures, all commons: the 1–2 band the
+  curve rework called for. The couriers and runners (the Roof Runner,
+  the Bubble Courier — Charge), the fliers (the Forum Sparrow, the
+  Bramble Wren, the Ember Wisp), the scouts and darters (the Whistle
+  Scout, the Fry Skirmisher, the Moss Sprite — Infiltrate), the
+  beaters (the Pack Mule, the Antler Fawn, the Bone Pip), and the
+  small machinery of a summer interregnum: the Sling Brat's nip, the
+  Torch Bearer's lamp on the wall, the Anemone Keeper's shrimp banner,
+  the Grave Rat's last rat.
 
 - **The senate answers in order** — the count (the Wax Tablets) and
   the VETO (the Voice of Veto — the edict, the attacker's weakest

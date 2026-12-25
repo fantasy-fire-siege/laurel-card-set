@@ -2026,5 +2026,308 @@
     "flavorText": "The beds breathe, and the ranks that answer are more than the roll asks.",
     "artist": "",
     "artworkLicensor": ""
+  },
+  {
+    "guid": "88d28f7a-aaf2-417d-8620-12ea4f25e413",
+    "name": "The Roof Runner",
+    "faction": "empire",
+    "type": "Creature",
+    "typeLine": "Creature — Courier",
+    "subType": "Courier",
+    "subTypes": [
+      "Courier"
+    ],
+    "cost": 1,
+    "rarity": "common",
+    "loyalty": 1,
+    "attack": "1",
+    "defense": "1",
+    "ruleText": "Charge.",
+    "flavorText": "The pigeons carry the gossip. The runner carries the truth.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "d3c79d10-5684-46e9-816c-310e868de016",
+    "name": "The Forum Sparrow",
+    "faction": "empire",
+    "type": "Creature",
+    "typeLine": "Creature — Bird",
+    "subType": "Bird",
+    "subTypes": [
+      "Bird"
+    ],
+    "cost": 1,
+    "rarity": "common",
+    "loyalty": 1,
+    "attack": "1",
+    "defense": "1",
+    "ruleText": "Flying.",
+    "flavorText": "The senator's bread is the republic's bread, if you are quick.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "97f76958-5f7f-4d34-a23f-2a99fbcba9ad",
+    "name": "The Torch Bearer",
+    "faction": "empire",
+    "type": "Creature",
+    "typeLine": "Creature — Acolyte",
+    "subType": "Acolyte",
+    "subTypes": [
+      "Acolyte"
+    ],
+    "cost": 1,
+    "rarity": "common",
+    "loyalty": 1,
+    "attack": "1",
+    "defense": "1",
+    "ruleText": "Arrival: Your castle gains 1 defence.",
+    "flavorText": "The fire does not hurry. Neither does it stop.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "b8dd5bbf-334e-4bc5-9228-b05f801a55e0",
+    "name": "The Whistle Scout",
+    "faction": "redBanner",
+    "type": "Creature",
+    "typeLine": "Creature — Scout",
+    "subType": "Scout",
+    "subTypes": [
+      "Scout"
+    ],
+    "cost": 1,
+    "rarity": "common",
+    "loyalty": 1,
+    "attack": "1",
+    "defense": "1",
+    "ruleText": "Infiltrate.",
+    "flavorText": "One note means dust. Two means the dust is marching.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "e27d6f14-839f-426e-9536-74e6ce25fec0",
+    "name": "The Pack Mule",
+    "faction": "redBanner",
+    "type": "Creature",
+    "typeLine": "Creature — Mule",
+    "subType": "Mule",
+    "subTypes": [
+      "Mule"
+    ],
+    "cost": 2,
+    "rarity": "common",
+    "loyalty": 1,
+    "attack": "2",
+    "defense": "2",
+    "ruleText": "",
+    "flavorText": "The column marches on its stomach. The stomach walks.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "75c00a6b-9c43-47fa-84aa-5cf6f92ac041",
+    "name": "The Sling Brat",
+    "faction": "redBanner",
+    "type": "Creature",
+    "typeLine": "Creature — Shepherd",
+    "subType": "Shepherd",
+    "subTypes": [
+      "Shepherd"
+    ],
+    "cost": 1,
+    "rarity": "common",
+    "loyalty": 1,
+    "attack": "1",
+    "defense": "1",
+    "ruleText": "Use: Deal 1 damage to the enemy castle.",
+    "flavorText": "Raised on clay targets. The real ones fly slower.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "cce18826-fd38-454a-a95f-6adbdaf2eb1d",
+    "name": "The Fry Skirmisher",
+    "faction": "houseOfNobles",
+    "type": "Creature",
+    "typeLine": "Creature — Fry Guard",
+    "subType": "Fry Guard",
+    "subTypes": [
+      "Fry",
+      "Guard"
+    ],
+    "cost": 1,
+    "rarity": "common",
+    "loyalty": 1,
+    "attack": "1",
+    "defense": "1",
+    "ruleText": "Infiltrate.",
+    "flavorText": "The guard school starts small. So does the spear.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "e9a3f892-9a74-4d45-8815-4138bfbc56cd",
+    "name": "The Bubble Courier",
+    "faction": "houseOfNobles",
+    "type": "Creature",
+    "typeLine": "Creature — Seafolk Courier",
+    "subType": "Seafolk Courier",
+    "subTypes": [
+      "Seafolk",
+      "Courier"
+    ],
+    "cost": 1,
+    "rarity": "common",
+    "loyalty": 1,
+    "attack": "1",
+    "defense": "1",
+    "ruleText": "Charge.",
+    "flavorText": "The lamps kindle as she passes. The mail is never late.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "7e70ac95-2eaa-497a-9394-e513e087cc12",
+    "name": "The Anemone Keeper",
+    "faction": "houseOfNobles",
+    "type": "Creature",
+    "typeLine": "Creature — Seafolk Keeper",
+    "subType": "Seafolk Keeper",
+    "subTypes": [
+      "Seafolk",
+      "Keeper"
+    ],
+    "cost": 1,
+    "rarity": "common",
+    "loyalty": 1,
+    "attack": "0",
+    "defense": "1",
+    "ruleText": "Arrival: Put a 1/1 Shrimp token onto your board.",
+    "flavorText": "The banner is pink and very small. The shrimp take it seriously.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "e21ba104-ee43-4420-8eef-357250cc2f50",
+    "name": "The Antler Fawn",
+    "faction": "gaian",
+    "type": "Creature",
+    "typeLine": "Creature — Fawn",
+    "subType": "Fawn",
+    "subTypes": [
+      "Fawn"
+    ],
+    "cost": 2,
+    "rarity": "common",
+    "loyalty": 1,
+    "attack": "2",
+    "defense": "1",
+    "ruleText": "",
+    "flavorText": "The nubs are a promise. The clearing holds its breath.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "7b7776d8-f15f-4d86-987e-f506152318e2",
+    "name": "The Moss Sprite",
+    "faction": "gaian",
+    "type": "Creature",
+    "typeLine": "Creature — Sprite",
+    "subType": "Sprite",
+    "subTypes": [
+      "Sprite"
+    ],
+    "cost": 1,
+    "rarity": "common",
+    "loyalty": 1,
+    "attack": "1",
+    "defense": "1",
+    "ruleText": "Infiltrate.",
+    "flavorText": "What the oak keeps ajar, the sprite keeps borrowing.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "2af5451d-566b-43d4-a9dd-2c1719b3f503",
+    "name": "The Bramble Wren",
+    "faction": "gaian",
+    "type": "Creature",
+    "typeLine": "Creature — Bird",
+    "subType": "Bird",
+    "subTypes": [
+      "Bird"
+    ],
+    "cost": 1,
+    "rarity": "common",
+    "loyalty": 1,
+    "attack": "1",
+    "defense": "1",
+    "ruleText": "Flying.",
+    "flavorText": "Small, loud, and certain. The hawk keeps its distance.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "eef8a88b-88cf-41f1-a2c1-748de49f15d8",
+    "name": "The Bone Pip",
+    "faction": "darkLegion",
+    "type": "Creature",
+    "typeLine": "Creature — Skeleton",
+    "subType": "Skeleton",
+    "subTypes": [
+      "Skeleton"
+    ],
+    "cost": 1,
+    "rarity": "common",
+    "loyalty": 1,
+    "attack": "2",
+    "defense": "1",
+    "ruleText": "",
+    "flavorText": "The cuirass was never his size. The duty is.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "b42f5d5d-d93b-4506-bc5f-b0c2195e5b90",
+    "name": "The Ember Wisp",
+    "faction": "darkLegion",
+    "type": "Creature",
+    "typeLine": "Creature — Wisp",
+    "subType": "Wisp",
+    "subTypes": [
+      "Wisp"
+    ],
+    "cost": 1,
+    "rarity": "common",
+    "loyalty": 1,
+    "attack": "1",
+    "defense": "1",
+    "ruleText": "Flying.",
+    "flavorText": "A coin of light for the road. The dead pay their lamps.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "57e3f82c-761e-42bb-bdd0-634405cc6964",
+    "name": "The Grave Rat",
+    "faction": "darkLegion",
+    "type": "Creature",
+    "typeLine": "Creature — Rat",
+    "subType": "Rat",
+    "subTypes": [
+      "Rat"
+    ],
+    "cost": 1,
+    "rarity": "common",
+    "loyalty": 1,
+    "attack": "1",
+    "defense": "1",
+    "ruleText": "Fallen: Put a 1/1 Rat token onto your board.",
+    "flavorText": "The strap tastes like victory. The rat does not care whose.",
+    "artist": "",
+    "artworkLicensor": ""
   }
 ]
