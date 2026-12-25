@@ -180,10 +180,12 @@ dress; each answers in its own way):
   Iron Rain on everything, the Dust of March over a passing column,
   the Signal Fires' overrun on the beacon chain. The harbour answers
   in the water — the Undertow Pull takes every attacker down at once,
-  the Pearl Storm spends the ransom, the Coral Verdict encases. The
+  the Pearl Storm spends the ransom, the Coral Verdict encases as
+  many as the day's spells name. The
   frontier answers in green — the Green Awakening wakes the host, the
   Root Snares knot the path. The dead answer in fire — the Witchfire
-  Column, the Rust Wind over the parade racks, and the Hollow Muster,
+  Column holding what it touches (multicast), the Rust Wind over the
+  parade racks, and the Hollow Muster,
   whose beds breathe and whose count is short no longer.
 
 - **The senate answers in order** — the count (the Wax Tablets) and
