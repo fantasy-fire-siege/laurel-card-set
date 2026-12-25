@@ -86,8 +86,10 @@ bone white, rusted bronze, cold moonlight, witchfire green.
   the **Warding Rite** (2 — the defender's ward, was Shield, the
   attacker's toy), the **Signal Fires** (3 — the ward beside Shield
   for the watchman), and the **Sanctuary Dome** (2 — the dome over the
-  court; its multicast was dropped — the rider needs a targeted line,
-  and the ward aims at no creature).
+  court — and THE SANCTUARY DOME, reworked again (script 2): 1 mana,
+  Your castle gains 1 defence. / Multicast — the castle counts for the
+  rider now (SCRIPT_VERSION 2; the gate admits a wall line; the set
+  declares scriptVersion 2).
 - **The Bone Palisade** (wave six, riding this pass) files to Spell:
   Your castle gains 2 defence., at 2 — the camp's day-wall, the
   Hollow Decree's cheap twin. The wave files to no enchantment at
