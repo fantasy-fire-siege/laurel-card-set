@@ -2601,5 +2601,125 @@
     "flavorText": "The white half drills the watch. The watch holds.",
     "artist": "",
     "artworkLicensor": ""
+  },
+  {
+    "guid": "26f4ba39-4e27-46f1-bbe7-e45d653b6df5",
+    "name": "The Chained Leviathan",
+    "faction": "houseOfNobles",
+    "type": "Creature",
+    "typeLine": "Creature — Leviathan",
+    "subType": "Leviathan",
+    "subTypes": [
+      "Leviathan"
+    ],
+    "cost": 6,
+    "rarity": "uncommon",
+    "loyalty": 1,
+    "attack": "3",
+    "defense": "4",
+    "ruleText": "Flow.",
+    "flavorText": "Chained at the gate since the coronation. The court feeds it; the gate holds.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "88e1303a-5c11-472b-9c2f-f3db20fc945b",
+    "name": "The Skeleton General",
+    "faction": "darkLegion",
+    "type": "Creature",
+    "typeLine": "Creature — Skeleton",
+    "subType": "Skeleton",
+    "subTypes": [
+      "Skeleton"
+    ],
+    "cost": 6,
+    "rarity": "rare",
+    "loyalty": 1,
+    "attack": "4",
+    "defense": "4",
+    "ruleText": "Arrival: Your Skeletons get +1/+1 today.",
+    "flavorText": "The lantern-heart is lit by an acolyte's hand. If the flame goes out, he stands frozen — so the flame never goes out.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "6adb8d72-43d3-4b8a-8b60-03840ea15635",
+    "name": "The Wooden Beast",
+    "faction": "redBanner",
+    "type": "Creature",
+    "typeLine": "Creature — Beast",
+    "subType": "Beast",
+    "subTypes": [
+      "Beast"
+    ],
+    "cost": 6,
+    "rarity": "uncommon",
+    "loyalty": 1,
+    "attack": "4",
+    "defense": "4",
+    "ruleText": "Breach: Deal 2 damage to the enemy castle.",
+    "flavorText": "The fire watch walks beside it with wetted hides. One spark would end it.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "820ce8f0-6c4d-4ce3-9daa-e77aa204589b",
+    "name": "The War Dinosaur",
+    "faction": "empire",
+    "type": "Creature",
+    "typeLine": "Creature — Dinosaur",
+    "subType": "Dinosaur",
+    "subTypes": [
+      "Dinosaur"
+    ],
+    "cost": 6,
+    "rarity": "uncommon",
+    "loyalty": 1,
+    "attack": "4",
+    "defense": "4",
+    "ruleText": "",
+    "flavorText": "It answers no drum and no officer. The keeper's whistle is the empire's whole cavalry command.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "11fee8b9-ea98-4641-997a-d6eb511cd64f",
+    "name": "Patron of the Empire",
+    "faction": "empire",
+    "type": "Creature",
+    "typeLine": "Creature — Eagle",
+    "subType": "Eagle",
+    "subTypes": [
+      "Eagle"
+    ],
+    "cost": 6,
+    "rarity": "uncommon",
+    "loyalty": 1,
+    "attack": "3",
+    "defense": "4",
+    "ruleText": "Flying.\nArrival: Your host gets +1/+0 today.",
+    "flavorText": "The column halts. The standards lift. The Patron turns once toward the sun and the march goes on.",
+    "artist": "",
+    "artworkLicensor": ""
+  },
+  {
+    "guid": "24ba4fb3-2f09-4541-bc20-509124e2110a",
+    "name": "The Red Banner Commander",
+    "faction": "redBanner",
+    "type": "Creature",
+    "typeLine": "Creature — Commander",
+    "subType": "Commander",
+    "subTypes": [
+      "Commander"
+    ],
+    "cost": 6,
+    "rarity": "rare",
+    "loyalty": 1,
+    "attack": "3",
+    "defense": "4",
+    "ruleText": "Arrival: Your host gains overrun today.",
+    "flavorText": "She reads the roads while the army moves to her signals. The griffon reads the wind.",
+    "artist": "",
+    "artworkLicensor": ""
   }
 ]

@@ -13,19 +13,20 @@ the game's copy lives in its git history. Grows with the waves.)
 
 **Laurel** (`laurel`) is a set that stands alone, like every set: its
 pool is its own cards and nothing else. Rome (docs/FACTIONS.md holds
-the factions' canon — this set is its first full dress): one hundred and thirty-six
+the factions' canon — this set is its first full dress): one hundred and forty-two
 cards are in (the set repository's `cards.json`) — the thirty-five of
 the opening delivery (the Pearl Court left, its artwork unusable), the Empty Throne's three, wave three's thirteen,
 wave four's fourteen (the delivery), wave five's thirteen (the
 mechanics wave), wave six's fourteen (the siege wave), wave
 seven's fourteen (the answer wave), wave eight's fifteen (the
-hatchlings), the capitals' two (the seats), and wave nine's thirteen
-(the muster — the Cyclops Wallwright left, its artwork and its shape) — a full
+hatchlings), the capitals' two (the seats), wave nine's thirteen
+(the muster — the Cyclops Wallwright left, its artwork and its shape),
+and wave ten's six (the heavies) — a full
 spread of the five factions. Every artwork arrived with its card and
 is printed (`art/`, kept with the prompts in `originals/`;
 `manifest_wave1.md` — the delivery CSVs brought in per
-`manifest_wave4.md`, `manifest_wave6.md`, `manifest_wave8.md` and
-`manifest_capitals.md`).
+`manifest_wave4.md`, `manifest_wave6.md`, `manifest_wave8.md`,
+`manifest_capitals.md` and `manifest_wave10.md`).
 
 **THE EMPTY THRONE — the set's background.** Nine years ago the last
 emperor died without an heir, and that night the Dark Lantern on the
@@ -204,6 +205,17 @@ dress; each answers in its own way):
   the Ember Wisp filed to a ward at 1 — its light takes 1 off the
   castle's day — the Grave
   Rat's last rat.
+- **Wave ten — the heavies.** Six more, all at 6 mana — the tops of
+  the curve, the set's first 6-drops since the shift. The court
+  chains its engine: the Chained Leviathan (3/4, FLOW — it grows with
+  every cast and the bridle holds). The dead raise their commander:
+  the Skeleton General (rare — 4/4, his Arrival arms every Skeleton
+  for the day). The march raises hers: the Red Banner Commander
+  (rare — 3/4, her Arrival signals the host THROUGH: overrun). The
+  haulers and the beasts: the Wooden Beast (Breach: 2 — one spark
+  would end it), the War Dinosaur (plain 4/4 — it answers no drum and
+  no officer), Patron of the Empire (Flying, the host salutes
+  +1/+0).
 
 - **The senate answers in order** — the count (the Wax Tablets) and
   the VETO (the Voice of Veto — the edict, the attacker's weakest
@@ -222,9 +234,11 @@ dress; each answers in its own way):
   six the Shield of the Ninth (a thing canonically scarce — the lost
   legion's last shield); the
   capitals the seats themselves (one of a kind — the Ten Thousand
-  Banners and the Silent Throne, the fortress walls that pay the tax); wave seven the Census Wind (the mass rite's
-  wind — the multicast bounce, a big turn's play). Everything else
-  prices on the curve.
+  Banners and the Silent Throne, the fortress walls that pay the tax);
+  wave seven the Census Wind (the mass rite's wind — the multicast
+  bounce, a big turn's play); wave ten the commanders (the Skeleton
+  General and the Red Banner Commander — the leaders of the roll and
+  of the march). Everything else prices on the curve.
 - **The cities took the bonus variants their faction did not hold** —
   the pool's cities already hold every bonus line in some variant,
   and no two cities of a faction share one: the Shadowed Throne taxes
