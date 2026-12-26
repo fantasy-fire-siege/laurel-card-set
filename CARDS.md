@@ -10,7 +10,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Old Rampart](print/laurel/5e99cbd4-d7a5-4425-bdbc-319a0695a2c2.webp) | The Empire | City | — | wall 5 | uncommon |
 | [The Shadowed Throne](print/laurel/3984d8fb-6032-45f7-a989-ac7d39a5b6ab.webp) | The Empire | City | — | wall 5 | uncommon |
 | [The White Colosseum](print/laurel/8db05112-ca94-4397-9857-79d97f1fb88e.webp) | The Empire | City | — | wall 10 | uncommon |
-| [Patron of the Empire](print/laurel/11fee8b9-ea98-4641-997a-d6eb511cd64f.webp) | The Empire | Creature — Eagle | 6 | 3/4 | uncommon |
+| [Patron of the Empire](print/laurel/11fee8b9-ea98-4641-997a-d6eb511cd64f.webp) | The Empire | Creature — Eagle | 6 | 3/4 | rare |
 | [The Elephant Tower](print/laurel/1053cf04-fb7e-4844-8b01-a0529f85850e.webp) | The Empire | Creature — Elephant | 5 | 3/4 | uncommon |
 | [The Forum Sparrow](print/laurel/d3c79d10-5684-46e9-816c-310e868de016.webp) | The Empire | Creature — Bird | 1 | 1/1 | common |
 | [The Forum's Reader](print/laurel/ee86533f-d6ca-4139-b53e-69342ee733d3.webp) | The Empire | Creature — Herald | 2 | 1/2 | common |
@@ -26,7 +26,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Silent Accuser](print/laurel/9648bc22-1313-4165-8ec8-6280c3033c34.webp) | The Empire | Creature — Accuser | 3 | 2/2 | uncommon |
 | [The Torch Bearer](print/laurel/97f76958-5f7f-4d34-a23f-2a99fbcba9ad.webp) | The Empire | Creature — Acolyte | 1 | 1/1 | common |
 | [The Troll Sapper](print/laurel/3265ed75-d1b1-42b0-9b33-07a3ec2ebd22.webp) | The Empire | Creature — Troll | 3 | 2/2 | uncommon |
-| [The War Dinosaur](print/laurel/820ce8f0-6c4d-4ce3-9daa-e77aa204589b.webp) | The Empire | Creature — Dinosaur | 6 | 4/4 | uncommon |
+| [The War Dinosaur](print/laurel/820ce8f0-6c4d-4ce3-9daa-e77aa204589b.webp) | The Empire | Creature — Dinosaur | 6 | 4/4 | rare |
 | [The Burning Edict](print/laurel/0f32b848-40e7-451b-85bf-b42be592c514.webp) | The Empire | Spell | 3 | — | common |
 | [The Empty Throne](print/laurel/2a21bb4b-8cc3-4f03-8834-3a0c45514531.webp) | The Empire | Spell — Legendary Effect | 4 | — | rare |
 | [The Paved Roads](print/laurel/6fc18c8b-1833-412e-a479-024aed42b96d.webp) | The Empire | Spell — Legendary Effect | 2 | — | uncommon |
@@ -62,7 +62,6 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Wall of Shields](print/laurel/f79954ad-3c4f-4ed9-a872-ef12cfff12a2.webp) | Red Banner | Creature — Legionary | 3 | 1/4 | common |
 | [The Warg Picket](print/laurel/711e1131-2c65-4719-b1d2-66915f004fad.webp) | Red Banner | Creature — Warg | 2 | 2/2 | common |
 | [The Whistle Scout](print/laurel/b8dd5bbf-334e-4bc5-9228-b05f801a55e0.webp) | Red Banner | Creature — Scout | 1 | 1/1 | common |
-| [The Wooden Beast](print/laurel/6adb8d72-43d3-4b8a-8b60-03840ea15635.webp) | Red Banner | Creature — Beast | 6 | 4/4 | uncommon |
 | [Break the Gate](print/laurel/36b473f8-4bec-4d4c-b7da-0e9d9b5b4b59.webp) | Red Banner | Spell | 3 | — | common |
 | [The Covered Ford](print/laurel/8ac2baf7-3437-48d6-83f3-90f8567825a7.webp) | Red Banner | Spell | 3 | — | common |
 | [The Dust of March](print/laurel/20cecd0e-c412-4676-a5d6-26e385f818e5.webp) | Red Banner | Spell | 2 | — | common |
@@ -83,6 +82,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Mist Messenger](print/laurel/044893bb-6740-4977-ab81-b37b7fe8d880.webp) | Gaian | Creature — Stag | 2 | 1/2 | rare |
 | [The Moss Sprite](print/laurel/7b7776d8-f15f-4d86-987e-f506152318e2.webp) | Gaian | Creature — Sprite | 1 | 1/1 | common |
 | [The Raven Circle](print/laurel/4c419e2a-334b-4026-83fe-38e2743c496b.webp) | Gaian | Creature — Seer | 3 | 1/3 | uncommon |
+| [The Wooden Beast](print/laurel/6adb8d72-43d3-4b8a-8b60-03840ea15635.webp) | Gaian | Creature — Beast | 6 | 4/4 | rare |
 | [The Green Awakening](print/laurel/91f15f4f-cee6-49fb-96f6-550bcb248111.webp) | Gaian | Spell | 3 | — | common |
 | [The Root Snares](print/laurel/0f1be311-c3cc-498c-8e26-adfe98fc372f.webp) | Gaian | Spell | 2 | — | common |
 | [The Grove Council](print/laurel/bb634978-3ba8-41fd-9144-f38f1d1e3c34.webp) | Gaian | Event | 3 | — | uncommon |
@@ -95,7 +95,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Tide Gate](print/laurel/8cb72d39-c1b5-420d-89b2-4ac8d4248ebd.webp) | House of Nobles | City | — | wall 6 | uncommon |
 | [The Anemone Keeper](print/laurel/7e70ac95-2eaa-497a-9394-e513e087cc12.webp) | House of Nobles | Creature — Seafolk Keeper | 1 | 0/1 | common |
 | [The Bubble Courier](print/laurel/e9a3f892-9a74-4d45-8815-4138bfbc56cd.webp) | House of Nobles | Creature — Seafolk Courier | 1 | 2/1 | common |
-| [The Chained Leviathan](print/laurel/26f4ba39-4e27-46f1-bbe7-e45d653b6df5.webp) | House of Nobles | Creature — Leviathan | 6 | 4/4 | uncommon |
+| [The Chained Leviathan](print/laurel/26f4ba39-4e27-46f1-bbe7-e45d653b6df5.webp) | House of Nobles | Creature — Leviathan | 6 | 4/4 | rare |
 | [The Coral Duelist](print/laurel/bd2bd72e-6aed-4af8-aa56-4499065f3268.webp) | House of Nobles | Creature — Merfolk Fencer | 2 | 1/2 | uncommon |
 | [The Coral Throne](print/laurel/18687d29-7205-4f25-842a-bc7af8c12999.webp) | House of Nobles | Creature — Seafolk King | 4 | 3/3 | rare |
 | [The Embassy Below](print/laurel/095412c4-5cf3-4cb4-964d-23a432791354.webp) | House of Nobles | Creature — Envoy | 3 | 2/2 | uncommon |
