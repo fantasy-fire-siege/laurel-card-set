@@ -1,31 +1,37 @@
 # Laurel — wave ten: the manifest (Laurel 138–143)
 
 Six new cards (the set repository's `cards.json`, the TENTH WAVE — the
-heavies): two Empire, two Red Banner, one House of Nobles, one Dark
-Legion — six creatures at 6 mana, the tops of the curve, the set's
-first 6-drops since the shift. Two rares (the commanders — rule 7's
-leaders). Laurel is one hundred and forty-two.
+heavies): two Empire, one Red Banner, one House of Nobles, one Dark
+Legion, one Gaian — six creatures at 6 mana, the tops of the curve,
+the set's first 6-drops since the shift. SIX RARES — the leader wave,
+the named exception to rule 6's count discipline: every card is its
+faction's flagship, designed as one. Laurel is one hundred and
+forty-two.
 
 The delivery's notes carried design briefs — filed to the grammar: the
 "high-end engine" takes the court's own mechanic (the Chained
-Leviathan — FLOW, the bridle holding a 3/4 that grows with every cast);
+Leviathan — RARE — 4/4, FLOW beside Arrival: Draw one random card from
+your faction's pool — the draw prices in the rare slot);
 the "high-end commanders" take the leader slot (the Skeleton General —
-RARE — arms the roll: Arrival: Your Skeletons get +2/+2 today; the
+RARE — musters and arms: Arrival: two 1/1 Skeletons, and a second
+Arrival: Your Skeletons get +2/+2 today; the
 Red Banner Commander — RARE — seals the alliance the canon always
 claimed and signals the host through: PACT: EMPIRE (the conquerors'
-mechanic — one mana of her cost must be the Empire's; the legions are
-the empire's other half, allied) beside Arrival: Your host gains
-overrun today — the charge is a spell's line only, the gate said so,
+mechanic — one mana of her cost must be the Empire's; the pact's tax
+buys the slot's top: 4/4 — the legions are the empire's other half,
+allied) beside Arrival: Your host gains overrun today — the charge is a spell's line only, the gate said so,
 and the overrun is the army moving). The wave re-signed as the
-factions' SEMI-LEADERS: the bodies and abilities stepped up — the
-Leviathan 4/4 Flow, the Beast's Breach 3, the Dinosaur charges through
-(Overrun), the Patron lifts the host +1/+1 beside her Flight. The
-haulers take their lines (the Wooden Beast — Breach: 3, the fire watch
-walking beside it); and the patron salutes
-(Patron of the Empire — Flying, Arrival: the host +1/+0 — a big animal
-is an uncommon body, however mythical). The Skeleton General's
-artwork is the delivery's own update: the `-4` folder carries the v2
-(same guid, the general towering ten times his legionaries). The
+factions' SEMI-LEADERS — all six RARE (the leader wave, the named
+exception to rule 6's count discipline): the bodies and abilities
+stepped up — the Beast is GAIAN where the living timber belongs
+(4/4, Overrun beside Breach: 3 — one spark would end it), the War
+Dinosaur's whistle sends it NOW (Charge beside Breach: 2), the Patron
+lifts the host +2/+2 beside her Flight (rare — the salute is worth
+the slot); and the patron salutes
+(Patron of the Empire — Flying, Arrival: the host +2/+2). The Skeleton General's artwork is the delivery's own update, twice:
+the `-4` folder's take, and the v2 delivered after it (same guid, the
+general towering ten times his legionaries) — the v2 is the one
+copied and printed. The
 `realm` column filed unchanged.
 
 **The artwork is IN** — all six rows of the delivery CSV
