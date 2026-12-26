@@ -2615,7 +2615,7 @@
     "cost": 6,
     "rarity": "uncommon",
     "loyalty": 1,
-    "attack": "3",
+    "attack": "4",
     "defense": "4",
     "ruleText": "Flow.",
     "flavorText": "Chained at the gate since the coronation. The court feeds it; the gate holds.",
@@ -2637,7 +2637,7 @@
     "loyalty": 1,
     "attack": "4",
     "defense": "4",
-    "ruleText": "Arrival: Your Skeletons get +1/+1 today.",
+    "ruleText": "Arrival: Your Skeletons get +2/+2 today.",
     "flavorText": "The lantern-heart is lit by an acolyte's hand. If the flame goes out, he stands frozen — so the flame never goes out.",
     "artist": "",
     "artworkLicensor": ""
@@ -2657,7 +2657,7 @@
     "loyalty": 1,
     "attack": "4",
     "defense": "4",
-    "ruleText": "Breach: Deal 2 damage to the enemy castle.",
+    "ruleText": "Breach: Deal 3 damage to the enemy castle.",
     "flavorText": "The fire watch walks beside it with wetted hides. One spark would end it.",
     "artist": "",
     "artworkLicensor": ""
@@ -2677,7 +2677,7 @@
     "loyalty": 1,
     "attack": "4",
     "defense": "4",
-    "ruleText": "",
+    "ruleText": "Overrun.",
     "flavorText": "It answers no drum and no officer. The keeper's whistle is the empire's whole cavalry command.",
     "artist": "",
     "artworkLicensor": ""
@@ -2697,7 +2697,7 @@
     "loyalty": 1,
     "attack": "3",
     "defense": "4",
-    "ruleText": "Flying.\nArrival: Your host gets +1/+0 today.",
+    "ruleText": "Flying.\nArrival: Your host gets +1/+1 today.",
     "flavorText": "The column halts. The standards lift. The Patron turns once toward the sun and the march goes on.",
     "artist": "",
     "artworkLicensor": ""
@@ -2717,7 +2717,7 @@
     "loyalty": 1,
     "attack": "3",
     "defense": "4",
-    "ruleText": "Arrival: Your host gains overrun today.",
+    "ruleText": "Pact: Empire.\nArrival: Your host gains overrun today.",
     "flavorText": "She reads the roads while the army moves to her signals. The griffon reads the wind.",
     "artist": "",
     "artworkLicensor": ""

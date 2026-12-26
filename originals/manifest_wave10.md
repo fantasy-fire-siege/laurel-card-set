@@ -10,13 +10,18 @@ The delivery's notes carried design briefs — filed to the grammar: the
 "high-end engine" takes the court's own mechanic (the Chained
 Leviathan — FLOW, the bridle holding a 3/4 that grows with every cast);
 the "high-end commanders" take the leader slot (the Skeleton General —
-RARE — raises the roll's power: Arrival: Your Skeletons get +1/+1
-today; the Red Banner Commander — RARE — signals the host through:
-Arrival: Your host gains overrun today — the charge is a spell's line
-only, the gate said so, and the overrun is the army moving); the
-haulers take their lines (the Wooden Beast — Breach: 2, the fire watch
-walking beside it; the War Dinosaur stays plain — it answers no drum
-and no officer, the body is the design); and the patron salutes
+RARE — arms the roll: Arrival: Your Skeletons get +2/+2 today; the
+Red Banner Commander — RARE — seals the alliance the canon always
+claimed and signals the host through: PACT: EMPIRE (the conquerors'
+mechanic — one mana of her cost must be the Empire's; the legions are
+the empire's other half, allied) beside Arrival: Your host gains
+overrun today — the charge is a spell's line only, the gate said so,
+and the overrun is the army moving). The wave re-signed as the
+factions' SEMI-LEADERS: the bodies and abilities stepped up — the
+Leviathan 4/4 Flow, the Beast's Breach 3, the Dinosaur charges through
+(Overrun), the Patron lifts the host +1/+1 beside her Flight. The
+haulers take their lines (the Wooden Beast — Breach: 3, the fire watch
+walking beside it); and the patron salutes
 (Patron of the Empire — Flying, Arrival: the host +1/+0 — a big animal
 is an uncommon body, however mythical). The Skeleton General's
 artwork is the delivery's own update: the `-4` folder carries the v2
