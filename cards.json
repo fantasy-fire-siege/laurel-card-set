@@ -681,7 +681,7 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "Each dusk your castle gains 2 defence.",
+    "ruleText": "Creatures deal no damage to your castle today.\nEach dusk your castle gains 2 defence.",
     "flavorText": "Nine years empty, and the hall outlasts everything thrown at it. A seat needs no occupant to be obeyed.",
     "artist": "",
     "artworkLicensor": ""
