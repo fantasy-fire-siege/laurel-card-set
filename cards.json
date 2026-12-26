@@ -2617,7 +2617,7 @@
     "loyalty": 1,
     "attack": "4",
     "defense": "4",
-    "ruleText": "Flow.\nArrival: Draw one random card from your faction's pool.",
+    "ruleText": "Unstoppable, Flow.\nArrival: Draw one random card from your faction's pool.",
     "flavorText": "Chained at the gate since the coronation. It grows with the court's every word, and it remembers them all.",
     "artist": "",
     "artworkLicensor": ""
@@ -2637,7 +2637,7 @@
     "loyalty": 1,
     "attack": "4",
     "defense": "4",
-    "ruleText": "Arrival: Put two 1/1 Skeleton tokens onto your board.\nArrival: Your Skeletons get +2/+2 today.",
+    "ruleText": "Unstoppable.\nArrival: Put two 1/1 Skeleton tokens onto your board.\nArrival: Your Skeletons get +2/+2 today.",
     "flavorText": "The lantern-heart is lit by an acolyte's hand. The roll answers it, and the roll is armed.",
     "artist": "",
     "artworkLicensor": ""
@@ -2657,7 +2657,7 @@
     "loyalty": 1,
     "attack": "4",
     "defense": "4",
-    "ruleText": "Overrun.\nBreach: Deal 3 damage to the enemy castle.",
+    "ruleText": "Unstoppable, Overrun.\nBreach: Deal 3 damage to the enemy castle.",
     "flavorText": "The fire watch walks beside it with wetted hides. One spark would end it — and it ends gates.",
     "artist": "",
     "artworkLicensor": ""
@@ -2677,7 +2677,7 @@
     "loyalty": 1,
     "attack": "4",
     "defense": "4",
-    "ruleText": "Charge.\nBreach: Deal 2 damage to the enemy castle.",
+    "ruleText": "Unstoppable, Charge.\nBreach: Deal 2 damage to the enemy castle.",
     "flavorText": "It answers no drum and no officer. The keeper's whistle sends it now.",
     "artist": "",
     "artworkLicensor": ""
@@ -2697,7 +2697,7 @@
     "loyalty": 1,
     "attack": "3",
     "defense": "4",
-    "ruleText": "Flying.\nArrival: Your host gets +2/+2 today.",
+    "ruleText": "Unstoppable, Flying.\nArrival: Your host gets +2/+2 today.",
     "flavorText": "The column halts. The standards lift. The Patron turns once toward the sun and the march goes on taller.",
     "artist": "",
     "artworkLicensor": ""
