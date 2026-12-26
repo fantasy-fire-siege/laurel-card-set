@@ -21,7 +21,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Omen Birds](print/laurel/96e92d39-ee34-4f6d-90fb-339e5eabbd67.webp) | The Empire | Creature — Augur | 3 | 1/3 | rare |
 | [The Recruiting Sergeant](print/laurel/e1dae67e-76db-40a1-91df-9dd0cc56ce29.webp) | The Empire | Creature — Senator | 2 | 1/2 | common |
 | [The Roof Runner](print/laurel/88d28f7a-aaf2-417d-8620-12ea4f25e413.webp) | The Empire | Creature — Courier | 1 | 1/1 | common |
-| [The Senator's Address](print/laurel/c71e3fb6-6a45-47d3-b897-2d0c4907bfc8.webp) | The Empire | Creature — Senator | 2 | 2/2 | uncommon |
+| [The Senator's Address](print/laurel/c71e3fb6-6a45-47d3-b897-2d0c4907bfc8.webp) | The Empire | Creature — Senator | 2 | 1/2 | uncommon |
 | [The Shoal Marine](print/laurel/f740cf52-9aa4-4f1b-9dd3-74a2267c138c.webp) | The Empire | Creature — Gill-man | 3 | 1/4 | uncommon |
 | [The Silent Accuser](print/laurel/9648bc22-1313-4165-8ec8-6280c3033c34.webp) | The Empire | Creature — Accuser | 3 | 2/2 | uncommon |
 | [The Torch Bearer](print/laurel/97f76958-5f7f-4d34-a23f-2a99fbcba9ad.webp) | The Empire | Creature — Acolyte | 1 | 1/1 | common |
