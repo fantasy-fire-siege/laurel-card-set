@@ -206,16 +206,18 @@ dress; each answers in its own way):
   castle's day — the Grave
   Rat's last rat.
 - **Wave ten — the heavies.** Six more, all at 6 mana — the tops of
-  the curve, the set's first 6-drops since the shift. The court
-  chains its engine: the Chained Leviathan (3/4, FLOW — it grows with
-  every cast and the bridle holds). The dead raise their commander:
-  the Skeleton General (rare — 4/4, his Arrival arms every Skeleton
-  for the day). The march raises hers: the Red Banner Commander
-  (rare — 3/4, her Arrival signals the host THROUGH: overrun). The
-  haulers and the beasts: the Wooden Beast (Breach: 2 — one spark
-  would end it), the War Dinosaur (plain 4/4 — it answers no drum and
-  no officer), Patron of the Empire (Flying, the host salutes
-  +1/+0).
+  the curve, the set's first 6-drops since the shift, re-signed as the
+  factions' SEMI-LEADERS. The court chains its engine: the Chained
+  Leviathan (4/4, FLOW — it grows with every cast and the bridle
+  holds). The dead raise their commander: the Skeleton General
+  (rare — 4/4, his Arrival arms every Skeleton +2/+2 for the day).
+  The march raises hers: the Red Banner Commander (rare — 3/4, PACT:
+  EMPIRE — one mana of her cost is the Empire's, the alliance the
+  canon always claimed, the conquerors' mechanic — and her Arrival
+  signals the host THROUGH: overrun). The haulers and the beasts: the
+  Wooden Beast (Breach: 3 — one spark would end it), the War Dinosaur
+  (4/4, Overrun — it answers no drum and no officer), Patron of the
+  Empire (Flying, the host salutes +1/+1).
 
 - **The senate answers in order** — the count (the Wax Tablets) and
   the VETO (the Voice of Veto — the edict, the attacker's weakest
