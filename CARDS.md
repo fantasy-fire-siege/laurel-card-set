@@ -54,7 +54,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Night Watch](print/laurel/3f875b08-8bc7-4e31-893d-bddb74395895.webp) | Red Banner | Creature — Sentry | 1 | 1/1 | common |
 | [The Oni Gateward](print/laurel/718dcc8f-38eb-4f7b-94be-24b7a8407dd3.webp) | Red Banner | Creature — Oni | 4 | 2/4 | uncommon |
 | [The Pack Mule](print/laurel/e27d6f14-839f-426e-9536-74e6ce25fec0.webp) | Red Banner | Creature — Mule | 2 | 2/2 | common |
-| [The Red Banner Commander](print/laurel/24ba4fb3-2f09-4541-bc20-509124e2110a.webp) | Red Banner | Creature — Commander | 6 | 3/4 | rare |
+| [The Red Banner Commander](print/laurel/24ba4fb3-2f09-4541-bc20-509124e2110a.webp) | Red Banner | Creature — Commander | 6 | 4/4 | rare |
 | [The Sleepless Watch](print/laurel/d7845f82-3ba7-4127-9baf-9d2d6816e3af.webp) | Red Banner | Creature — Sentinel | 2 | 1/2 | common |
 | [The Sling Brat](print/laurel/75c00a6b-9c43-47fa-84aa-5cf6f92ac041.webp) | Red Banner | Creature — Shepherd | 1 | 1/1 | common |
 | [The Testudo Close](print/laurel/34d45954-274c-4fef-b3e6-0dc8d8fb6390.webp) | Red Banner | Creature — Legionary | 3 | 2/4 | common |

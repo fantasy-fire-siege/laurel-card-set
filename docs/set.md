@@ -211,7 +211,7 @@ dress; each answers in its own way):
   Leviathan (4/4, FLOW — it grows with every cast and the bridle
   holds). The dead raise their commander: the Skeleton General
   (rare — 4/4, his Arrival arms every Skeleton +2/+2 for the day).
-  The march raises hers: the Red Banner Commander (rare — 3/4, PACT:
+  The march raises hers: the Red Banner Commander (rare — 4/4, PACT:
   EMPIRE — one mana of her cost is the Empire's, the alliance the
   canon always claimed, the conquerors' mechanic — and her Arrival
   signals the host THROUGH: overrun). The haulers and the beasts: the
