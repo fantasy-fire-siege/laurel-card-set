@@ -2851,5 +2851,28 @@
     "tags": [
       "anime"
     ]
+  },
+  {
+    "guid": "f7fd0f58-74ca-42c9-b7ea-88e703fd1e1a",
+    "name": "The Messed Up God",
+    "faction": "darkLegion",
+    "type": "Creature",
+    "typeLine": "Creature \u2014 God",
+    "subType": "God",
+    "subTypes": [
+      "God"
+    ],
+    "cost": 5,
+    "rarity": "rare",
+    "loyalty": 1,
+    "attack": "4",
+    "defense": "5",
+    "ruleText": "Infiltrate.\nUse: Put two 1/1 Skeleton tokens onto your board.",
+    "flavorText": "He wears a beggar's robe and keeps a beggar's lantern, and the senate swears there has never been a god in the capital. Nine years now, and nobody sits the throne.",
+    "artist": "",
+    "artworkLicensor": "",
+    "variantOf": "d2bc987c-20fb-490a-a9a6-6c3c886ffe2f",
+    "treatment": "full-art",
+    "obtainability": "booster"
   }
 ]

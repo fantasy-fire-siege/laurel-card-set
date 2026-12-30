@@ -1,6 +1,6 @@
 # Every card of Laurel
 
-147 cards, in faction and type order. The name links the card's printed
+148 cards, in faction and type order. The name links the card's printed
 face; the PDF and the page pictures in `docs/` show the whole set
 ("What's inside" in the README).
 
@@ -129,6 +129,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Emperor's Debt](print/laurel/ef16b250-fe09-44e7-8a0d-b1a99b8d8358.webp) | Dark Legion | Creature — Skeleton | 2 | 2/1 | common |
 | [The Grave Rat](print/laurel/57e3f82c-761e-42bb-bdd0-634405cc6964.webp) | Dark Legion | Creature — Rat | 1 | 1/1 | common |
 | [The Messed Up God](print/laurel/d2bc987c-20fb-490a-a9a6-6c3c886ffe2f.webp) | Dark Legion | Creature — God | 5 | 4/5 | rare |
+| [The Messed Up God](print/laurel/f7fd0f58-74ca-42c9-b7ea-88e703fd1e1a.webp) | Dark Legion | Creature — God | 5 | 4/5 | rare |
 | [The Rusted Century](print/laurel/c399a753-4ad8-412b-adf5-6138e25abec4.webp) | Dark Legion | Creature — Skeleton | 3 | 2/2 | uncommon |
 | [The Second Grave](print/laurel/bc010f06-77ef-493a-a427-3684d8e43140.webp) | Dark Legion | Creature — Skeleton | 2 | 1/2 | common |
 | [The Skeleton General](print/laurel/88e1303a-5c11-472b-9c2f-f3db20fc945b.webp) | Dark Legion | Creature — Skeleton | 6 | 4/4 | rare |
