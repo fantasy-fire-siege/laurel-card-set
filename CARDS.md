@@ -1,6 +1,6 @@
 # Every card of Laurel
 
-142 cards, in faction and type order. The name links the card's printed
+147 cards, in faction and type order. The name links the card's printed
 face; the PDF and the page pictures in `docs/` show the whole set
 ("What's inside" in the README).
 
@@ -11,6 +11,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Shadowed Throne](print/laurel/3984d8fb-6032-45f7-a989-ac7d39a5b6ab.webp) | The Empire | City | — | wall 5 | uncommon |
 | [The White Colosseum](print/laurel/8db05112-ca94-4397-9857-79d97f1fb88e.webp) | The Empire | City | — | wall 10 | uncommon |
 | [Patron of the Empire](print/laurel/11fee8b9-ea98-4641-997a-d6eb511cd64f.webp) | The Empire | Creature — Eagle | 6 | 3/4 | rare |
+| [Patron of the Empire](print/laurel/368dfb90-9b05-453d-abdc-9190d5323354.webp) | The Empire | Creature — Eagle | 6 | 3/4 | rare |
 | [The Elephant Tower](print/laurel/1053cf04-fb7e-4844-8b01-a0529f85850e.webp) | The Empire | Creature — Elephant | 5 | 3/4 | uncommon |
 | [The Forum Sparrow](print/laurel/d3c79d10-5684-46e9-816c-310e868de016.webp) | The Empire | Creature — Bird | 1 | 1/1 | common |
 | [The Forum's Reader](print/laurel/ee86533f-d6ca-4139-b53e-69342ee733d3.webp) | The Empire | Creature — Herald | 2 | 1/2 | common |
@@ -55,6 +56,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Oni Gateward](print/laurel/718dcc8f-38eb-4f7b-94be-24b7a8407dd3.webp) | Red Banner | Creature — Oni | 4 | 2/4 | uncommon |
 | [The Pack Mule](print/laurel/e27d6f14-839f-426e-9536-74e6ce25fec0.webp) | Red Banner | Creature — Mule | 2 | 2/2 | common |
 | [The Red Banner Commander](print/laurel/24ba4fb3-2f09-4541-bc20-509124e2110a.webp) | Red Banner | Creature — Commander | 6 | 4/4 | rare |
+| [The Red Banner Commander](print/laurel/67625be8-6db5-4cc0-9610-9b0d9aa68d73.webp) | Red Banner | Creature — Commander | 6 | 4/4 | rare |
 | [The Sleepless Watch](print/laurel/d7845f82-3ba7-4127-9baf-9d2d6816e3af.webp) | Red Banner | Creature — Sentinel | 2 | 1/2 | common |
 | [The Sling Brat](print/laurel/75c00a6b-9c43-47fa-84aa-5cf6f92ac041.webp) | Red Banner | Creature — Shepherd | 1 | 1/1 | common |
 | [The Testudo Close](print/laurel/34d45954-274c-4fef-b3e6-0dc8d8fb6390.webp) | Red Banner | Creature — Legionary | 3 | 2/4 | common |
@@ -80,6 +82,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Chieftain's Torc](print/laurel/9c113c7c-0e4a-431e-942c-ca3d7cb46ea7.webp) | Gaian | Creature — Chieftain | 2 | 1/2 | uncommon |
 | [The Elder Grove](print/laurel/f46b21c3-674b-434d-a559-e4f7a32f1c6a.webp) | Gaian | Creature — Treant | 4 | 3/3 | uncommon |
 | [The Mist Messenger](print/laurel/044893bb-6740-4977-ab81-b37b7fe8d880.webp) | Gaian | Creature — Stag | 2 | 1/2 | rare |
+| [The Mist Messenger](print/laurel/6f600f1a-95c8-4d7a-ba1f-9f63d9db00c4.webp) | Gaian | Creature — Stag | 2 | 1/2 | rare |
 | [The Moss Sprite](print/laurel/7b7776d8-f15f-4d86-987e-f506152318e2.webp) | Gaian | Creature — Sprite | 1 | 1/1 | common |
 | [The Raven Circle](print/laurel/4c419e2a-334b-4026-83fe-38e2743c496b.webp) | Gaian | Creature — Seer | 3 | 1/3 | uncommon |
 | [The Wooden Beast](print/laurel/6adb8d72-43d3-4b8a-8b60-03840ea15635.webp) | Gaian | Creature — Beast | 6 | 4/4 | rare |
@@ -96,6 +99,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Anemone Keeper](print/laurel/7e70ac95-2eaa-497a-9394-e513e087cc12.webp) | House of Nobles | Creature — Seafolk Keeper | 1 | 0/1 | common |
 | [The Bubble Courier](print/laurel/e9a3f892-9a74-4d45-8815-4138bfbc56cd.webp) | House of Nobles | Creature — Seafolk Courier | 1 | 2/1 | common |
 | [The Chained Leviathan](print/laurel/26f4ba39-4e27-46f1-bbe7-e45d653b6df5.webp) | House of Nobles | Creature — Leviathan | 6 | 4/4 | rare |
+| [The Chained Leviathan](print/laurel/1be305ad-db8d-4553-be92-36bfecce9b21.webp) | House of Nobles | Creature — Leviathan | 6 | 4/4 | rare |
 | [The Coral Duelist](print/laurel/bd2bd72e-6aed-4af8-aa56-4499065f3268.webp) | House of Nobles | Creature — Merfolk Fencer | 2 | 1/2 | uncommon |
 | [The Coral Throne](print/laurel/18687d29-7205-4f25-842a-bc7af8c12999.webp) | House of Nobles | Creature — Seafolk King | 4 | 3/3 | rare |
 | [The Embassy Below](print/laurel/095412c4-5cf3-4cb4-964d-23a432791354.webp) | House of Nobles | Creature — Envoy | 3 | 2/2 | uncommon |
@@ -128,6 +132,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Rusted Century](print/laurel/c399a753-4ad8-412b-adf5-6138e25abec4.webp) | Dark Legion | Creature — Skeleton | 3 | 2/2 | uncommon |
 | [The Second Grave](print/laurel/bc010f06-77ef-493a-a427-3684d8e43140.webp) | Dark Legion | Creature — Skeleton | 2 | 1/2 | common |
 | [The Skeleton General](print/laurel/88e1303a-5c11-472b-9c2f-f3db20fc945b.webp) | Dark Legion | Creature — Skeleton | 6 | 4/4 | rare |
+| [The Skeleton General](print/laurel/dd0ea040-6118-453f-949f-f7d0c49f7800.webp) | Dark Legion | Creature — Skeleton | 6 | 4/4 | rare |
 | [The Standard Remembers](print/laurel/61aa548e-7b3c-4a11-aa53-85f7a343312c.webp) | Dark Legion | Creature — Skeleton | 2 | 1/2 | common |
 | [The Bone Palisade](print/laurel/7c6bdb00-a83d-4373-82b8-c14330c986f1.webp) | Dark Legion | Spell | 2 | — | common |
 | [The Ember Wisp](print/laurel/b42f5d5d-d93b-4506-bc5f-b0c2195e5b90.webp) | Dark Legion | Spell | 1 | — | common |
