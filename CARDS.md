@@ -1,6 +1,6 @@
 # Every card of Laurel
 
-148 cards, in faction and type order. The name links the card's printed
+151 cards, in faction and type order. The name links the card's printed
 face; the PDF and the page pictures in `docs/` show the whole set
 ("What's inside" in the README).
 
@@ -42,6 +42,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Governor's Writ](print/laurel/1ecdc60c-f653-45b4-8e11-9b7d86644b1a.webp) | The Empire | Enchantment | 4 | — | common |
 | [The Purple Veil](print/laurel/f2f48168-473e-4f01-be8e-f5866c4c11e4.webp) | The Empire | Enchantment | 3 | — | common |
 | [The Red Colosseum](print/laurel/3713d4a6-ef84-4728-b4f6-368c899b4d67.webp) | Red Banner | City | — | wall 10 | uncommon |
+| [The Red Colosseum](print/laurel/8fd6ff0a-6190-458c-8ff8-8c3e2a395a70.webp) | Red Banner | City | — | wall 10 | uncommon |
 | [The Ten Thousand Banners](print/laurel/145aae13-aceb-4481-bf0c-4baa16dfb5af.webp) | Red Banner | City | — | wall 14 | rare |
 | [The Ash Road](print/laurel/d79a4cc0-7879-467c-8ee1-af8f4c3f03b3.webp) | Red Banner | Creature — Centurion | 2 | 1/2 | uncommon |
 | [The Centurion's Vigil](print/laurel/9518cb0d-670d-41c6-95cb-c10032a47338.webp) | Red Banner | Creature — Centurion | 3 | 2/3 | uncommon |
@@ -75,6 +76,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Uneasy Truce](print/laurel/5c99b0f1-3f30-41dc-ac51-93db39f11160.webp) | Red Banner | Enchantment | 3 | — | uncommon |
 | [The Rootfast Stones](print/laurel/63a6ea8b-42b2-4fae-91e3-c77acdf075b0.webp) | Gaian | City | — | wall 6 | uncommon |
 | [The Standing Vote](print/laurel/1b1d1900-a8e4-457e-bb74-504c89acbe2d.webp) | Gaian | City | — | wall 6 | uncommon |
+| [The Standing Vote](print/laurel/0183ec88-9c69-4a5e-b0c5-766e588398ba.webp) | Gaian | City | — | wall 6 | uncommon |
 | [The Antler Fawn](print/laurel/e21ba104-ee43-4420-8eef-357250cc2f50.webp) | Gaian | Creature — Fawn | 2 | 2/1 | common |
 | [The Antler Whisper](print/laurel/4ba821aa-fbfd-4513-9709-d00e7f5f38f2.webp) | Gaian | Creature — Stag | 4 | 3/3 | uncommon |
 | [The Bramble Gate](print/laurel/5002b636-9772-462f-b44c-e97dc5013073.webp) | Gaian | Creature — Hedge | 3 | 0/4 | common |
@@ -95,6 +97,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The Root-Prison](print/laurel/88a516b0-24fb-4359-b7a3-8f641864523c.webp) | Gaian | Enchantment | 2 | — | common |
 | [Nereia, the Drowned Capital](print/laurel/c72de0a2-2848-42a8-aeb8-28071c928433.webp) | House of Nobles | City | — | wall 7 | uncommon |
 | [The Drowned Forum](print/laurel/8032d848-e307-4b2a-b2b7-04bf2701cf3b.webp) | House of Nobles | City | — | wall 7 | uncommon |
+| [The Drowned Forum](print/laurel/95889474-97e4-4c54-993d-6c7eb37181cd.webp) | House of Nobles | City | — | wall 7 | uncommon |
 | [The Tide Gate](print/laurel/8cb72d39-c1b5-420d-89b2-4ac8d4248ebd.webp) | House of Nobles | City | — | wall 6 | uncommon |
 | [The Anemone Keeper](print/laurel/7e70ac95-2eaa-497a-9394-e513e087cc12.webp) | House of Nobles | Creature — Seafolk Keeper | 1 | 0/1 | common |
 | [The Bubble Courier](print/laurel/e9a3f892-9a74-4d45-8815-4138bfbc56cd.webp) | House of Nobles | Creature — Seafolk Courier | 1 | 2/1 | common |
