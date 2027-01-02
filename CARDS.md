@@ -1,6 +1,6 @@
 # Every card of Laurel
 
-169 cards, in faction and type order. The name links the card's printed
+170 cards, in faction and type order. The name links the card's printed
 face; the PDF and the page pictures in `docs/` show the whole set
 ("What's inside" in the README).
 
@@ -35,6 +35,7 @@ face; the PDF and the page pictures in `docs/` show the whole set
 | [The War Dinosaur](print/laurel/820ce8f0-6c4d-4ce3-9daa-e77aa204589b.webp) | The Empire | Creature — Dinosaur | 6 | 4/4 | rare |
 | [The Burning Edict](print/laurel/0f32b848-40e7-451b-85bf-b42be592c514.webp) | The Empire | Spell | 3 | — | common |
 | [The Empty Throne](print/laurel/2a21bb4b-8cc3-4f03-8834-3a0c45514531.webp) | The Empire | Spell — Legendary Effect | 4 | — | rare |
+| [The Empty Throne](print/laurel/164b80c4-8313-4f7f-bb69-7ba8d1f3f553.webp) | The Empire | Spell — Legendary Effect | 4 | — | rare |
 | [The Paved Roads](print/laurel/6fc18c8b-1833-412e-a479-024aed42b96d.webp) | The Empire | Spell — Legendary Effect | 2 | — | uncommon |
 | [The Voice of Veto](print/laurel/75c4759b-a2f3-4dd8-a9a7-e55b33d3cdcb.webp) | The Empire | Spell | 3 | — | uncommon |
 | [The Warding Rite](print/laurel/53e6c555-5070-4906-8616-4eeecd72892a.webp) | The Empire | Spell | 2 | — | common |
