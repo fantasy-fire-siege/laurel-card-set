@@ -22,7 +22,7 @@
     "name": "The Eagle Bearer",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Aquilifer",
+    "typeLine": "Creature — Aquilifer",
     "subType": "Aquilifer",
     "subTypes": [
       "Aquilifer"
@@ -60,7 +60,7 @@
     "name": "The Senator's Address",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Senator",
+    "typeLine": "Creature — Senator",
     "subType": "Senator",
     "subTypes": [
       "Senator"
@@ -116,7 +116,7 @@
     "name": "The Envoy at the Quay",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Seafolk Envoy",
+    "typeLine": "Creature — Seafolk Envoy",
     "subType": "Seafolk Envoy",
     "subTypes": [
       "Seafolk",
@@ -155,7 +155,7 @@
     "name": "The Chieftain's Torc",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Chieftain",
+    "typeLine": "Creature — Chieftain",
     "subType": "Chieftain",
     "subTypes": [
       "Chieftain"
@@ -175,7 +175,7 @@
     "name": "The Rusted Century",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Skeleton",
+    "typeLine": "Creature — Skeleton",
     "subType": "Skeleton",
     "subTypes": [
       "Skeleton"
@@ -195,7 +195,7 @@
     "name": "The Standard Remembers",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Skeleton",
+    "typeLine": "Creature — Skeleton",
     "subType": "Skeleton",
     "subTypes": [
       "Skeleton"
@@ -215,7 +215,7 @@
     "name": "The Night Watch",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Sentry",
+    "typeLine": "Creature — Sentry",
     "subType": "Sentry",
     "subTypes": [
       "Sentry"
@@ -226,7 +226,7 @@
     "attack": "1",
     "defense": "1",
     "ruleText": "Arrival: Deal 1 damage to the enemy castle.",
-    "flavorText": "He counts the hours until dawn \u2014 and where their watchmen sleep.",
+    "flavorText": "He counts the hours until dawn — and where their watchmen sleep.",
     "artist": "",
     "artworkLicensor": ""
   },
@@ -235,7 +235,7 @@
     "name": "The Ash Road",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Centurion",
+    "typeLine": "Creature — Centurion",
     "subType": "Centurion",
     "subTypes": [
       "Centurion"
@@ -255,7 +255,7 @@
     "name": "The Midnight Senator",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Senator",
+    "typeLine": "Creature — Senator",
     "subType": "Senator",
     "subTypes": [
       "Senator"
@@ -311,7 +311,7 @@
     "name": "The Coral Throne",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Seafolk King",
+    "typeLine": "Creature — Seafolk King",
     "subType": "Seafolk King",
     "subTypes": [
       "Seafolk",
@@ -332,7 +332,7 @@
     "name": "The Trident of the Deep",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Seafolk Guard",
+    "typeLine": "Creature — Seafolk Guard",
     "subType": "Seafolk Guard",
     "subTypes": [
       "Seafolk",
@@ -353,7 +353,7 @@
     "name": "The Antler Whisper",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Stag",
+    "typeLine": "Creature — Stag",
     "subType": "Stag",
     "subTypes": [
       "Stag"
@@ -373,7 +373,7 @@
     "name": "The Raven Circle",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Seer",
+    "typeLine": "Creature — Seer",
     "subType": "Seer",
     "subTypes": [
       "Seer"
@@ -393,7 +393,7 @@
     "name": "The Dead March",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Skeleton",
+    "typeLine": "Creature — Skeleton",
     "subType": "Skeleton",
     "subTypes": [
       "Skeleton"
@@ -413,7 +413,7 @@
     "name": "The Bone Standard",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Skeleton",
+    "typeLine": "Creature — Skeleton",
     "subType": "Skeleton",
     "subTypes": [
       "Skeleton"
@@ -433,7 +433,7 @@
     "name": "The Emperor's Debt",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Skeleton",
+    "typeLine": "Creature — Skeleton",
     "subType": "Skeleton",
     "subTypes": [
       "Skeleton"
@@ -453,7 +453,7 @@
     "name": "The Warbrand",
     "faction": "none",
     "type": "Relic",
-    "typeLine": "Relic \u2014 Equipment",
+    "typeLine": "Relic — Equipment",
     "subType": "Equipment",
     "subTypes": [
       "Equipment"
@@ -671,7 +671,7 @@
     "name": "The Empty Throne",
     "faction": "empire",
     "type": "Spell",
-    "typeLine": "Spell \u2014 Legendary Effect",
+    "typeLine": "Spell — Legendary Effect",
     "subType": "Legendary Effect",
     "subTypes": [
       "Legendary Effect"
@@ -700,7 +700,7 @@
     "attack": null,
     "defense": null,
     "ruleText": "Use: Put a 1/1 Skeleton token onto your board.",
-    "flavorText": "Its flame went out the day the last emperor died. Something answered \u2014 and it has answered every night since.",
+    "flavorText": "Its flame went out the day the last emperor died. Something answered — and it has answered every night since.",
     "artist": "",
     "artworkLicensor": ""
   },
@@ -709,7 +709,7 @@
     "name": "The Messed Up God",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature \u2014 God",
+    "typeLine": "Creature — God",
     "subType": "God",
     "subTypes": [
       "God"
@@ -729,7 +729,7 @@
     "name": "The Recruiting Sergeant",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Senator",
+    "typeLine": "Creature — Senator",
     "subType": "Senator",
     "subTypes": [
       "Senator"
@@ -740,7 +740,7 @@
     "attack": "1",
     "defense": "2",
     "ruleText": "Arrival: Put a 1/1 Soldier token onto your board.",
-    "flavorText": "Name, trade, next of kin \u2014 the empire writes you down before it writes you off.",
+    "flavorText": "Name, trade, next of kin — the empire writes you down before it writes you off.",
     "artist": "",
     "artworkLicensor": ""
   },
@@ -767,7 +767,7 @@
     "name": "The Paved Roads",
     "faction": "empire",
     "type": "Spell",
-    "typeLine": "Spell \u2014 Legendary Effect",
+    "typeLine": "Spell — Legendary Effect",
     "subType": "Legendary Effect",
     "subTypes": [
       "Legendary Effect"
@@ -787,7 +787,7 @@
     "name": "The Last Consul",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Senator",
+    "typeLine": "Creature — Senator",
     "subType": "Senator",
     "subTypes": [
       "Senator"
@@ -798,7 +798,7 @@
     "attack": "3",
     "defense": "4",
     "ruleText": "Arrival: Your host gets +2/+2 today.",
-    "flavorText": "The title had been empty for a decade \u2014 which is why nobody argued when he picked it up.",
+    "flavorText": "The title had been empty for a decade — which is why nobody argued when he picked it up.",
     "artist": "",
     "artworkLicensor": ""
   },
@@ -807,7 +807,7 @@
     "name": "The Wall of Shields",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Legionary",
+    "typeLine": "Creature — Legionary",
     "subType": "Legionary",
     "subTypes": [
       "Legionary"
@@ -845,7 +845,7 @@
     "name": "The Charging Standard",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Legionary",
+    "typeLine": "Creature — Legionary",
     "subType": "Legionary",
     "subTypes": [
       "Legionary"
@@ -874,7 +874,7 @@
     "attack": null,
     "defense": null,
     "ruleText": "Put a 1/1 Seafolk token onto your board.\nYour castle gains 1 defence.",
-    "flavorText": "One bell calls the muster. One warns the watch. The third \u2014 nobody talks about the third.",
+    "flavorText": "One bell calls the muster. One warns the watch. The third — nobody talks about the third.",
     "artist": "",
     "artworkLicensor": ""
   },
@@ -883,7 +883,7 @@
     "name": "The Coral Diadem",
     "faction": "none",
     "type": "Relic",
-    "typeLine": "Relic \u2014 Equipment",
+    "typeLine": "Relic — Equipment",
     "subType": "Equipment",
     "subTypes": [
       "Equipment"
@@ -903,7 +903,7 @@
     "name": "The Elder Grove",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Treant",
+    "typeLine": "Creature — Treant",
     "subType": "Treant",
     "subTypes": [
       "Treant"
@@ -941,7 +941,7 @@
     "name": "The Second Grave",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Skeleton",
+    "typeLine": "Creature — Skeleton",
     "subType": "Skeleton",
     "subTypes": [
       "Skeleton"
@@ -961,7 +961,7 @@
     "name": "The Hollow Decree",
     "faction": "darkLegion",
     "type": "Spell",
-    "typeLine": "Spell \u2014 Legendary Effect",
+    "typeLine": "Spell — Legendary Effect",
     "subType": "Legendary Effect",
     "subTypes": [
       "Legendary Effect"
@@ -981,7 +981,7 @@
     "name": "The Omen Birds",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Augur",
+    "typeLine": "Creature — Augur",
     "subType": "Augur",
     "subTypes": [
       "Augur"
@@ -1001,7 +1001,7 @@
     "name": "The Silent Accuser",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Accuser",
+    "typeLine": "Creature — Accuser",
     "subType": "Accuser",
     "subTypes": [
       "Accuser"
@@ -1039,7 +1039,7 @@
     "name": "The Centurion's Vigil",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Centurion",
+    "typeLine": "Creature — Centurion",
     "subType": "Centurion",
     "subTypes": [
       "Centurion"
@@ -1077,7 +1077,7 @@
     "name": "The Muster Scroll",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Clerk",
+    "typeLine": "Creature — Clerk",
     "subType": "Clerk",
     "subTypes": [
       "Clerk"
@@ -1097,7 +1097,7 @@
     "name": "The Embassy Below",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Envoy",
+    "typeLine": "Creature — Envoy",
     "subType": "Envoy",
     "subTypes": [
       "Envoy"
@@ -1117,7 +1117,7 @@
     "name": "The Salt Oracle",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Merfolk Oracle",
+    "typeLine": "Creature — Merfolk Oracle",
     "subType": "Merfolk Oracle",
     "subTypes": [
       "Merfolk",
@@ -1174,7 +1174,7 @@
     "name": "The Mist Messenger",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Stag",
+    "typeLine": "Creature — Stag",
     "subType": "Stag",
     "subTypes": [
       "Stag"
@@ -1212,7 +1212,7 @@
     "name": "The Census of Bone",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Skeleton",
+    "typeLine": "Creature — Skeleton",
     "subType": "Skeleton",
     "subTypes": [
       "Skeleton"
@@ -1250,7 +1250,7 @@
     "name": "The Tide's Apprentice",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Merfolk Student",
+    "typeLine": "Creature — Merfolk Student",
     "subType": "Merfolk Student",
     "subTypes": [
       "Merfolk",
@@ -1271,7 +1271,7 @@
     "name": "The Coral Duelist",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Merfolk Fencer",
+    "typeLine": "Creature — Merfolk Fencer",
     "subType": "Merfolk Fencer",
     "subTypes": [
       "Merfolk",
@@ -1292,7 +1292,7 @@
     "name": "The Pearl Chorister",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Merfolk Singer",
+    "typeLine": "Creature — Merfolk Singer",
     "subType": "Merfolk Singer",
     "subTypes": [
       "Merfolk",
@@ -1313,7 +1313,7 @@
     "name": "The Forum's Reader",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Herald",
+    "typeLine": "Creature — Herald",
     "subType": "Herald",
     "subTypes": [
       "Herald"
@@ -1333,7 +1333,7 @@
     "name": "The Drilled Column",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Legionary",
+    "typeLine": "Creature — Legionary",
     "subType": "Legionary",
     "subTypes": [
       "Legionary"
@@ -1361,7 +1361,7 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "Destroy target creature with attack 3 or less.\nMulticast \u2014 one more target for each spell we cast before this today.",
+    "ruleText": "Destroy target creature with attack 3 or less.\nMulticast — one more target for each spell we cast before this today.",
     "flavorText": "The roll is read, the unworthy struck. Cast well, and the list is long.",
     "artist": "",
     "artworkLicensor": ""
@@ -1379,7 +1379,7 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "Return target creature to its owner's hand.\nMulticast \u2014 one more target for each spell we cast before this today.",
+    "ruleText": "Return target creature to its owner's hand.\nMulticast — one more target for each spell we cast before this today.",
     "flavorText": "The court rules the tide. The tide returns whatever it is handed, and more.",
     "artist": "",
     "artworkLicensor": ""
@@ -1397,7 +1397,7 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "Deal 2 damage to any target.\nMulticast \u2014 one more target for each spell we cast before this today.",
+    "ruleText": "Deal 2 damage to any target.\nMulticast — one more target for each spell we cast before this today.",
     "flavorText": "Loose on the drum. A morning of drills is a volley that answers them.",
     "artist": "",
     "artworkLicensor": ""
@@ -1415,7 +1415,7 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "Put a +1/+1 counter on target creature.\nMulticast \u2014 one more target for each spell we cast before this today.",
+    "ruleText": "Put a +1/+1 counter on target creature.\nMulticast — one more target for each spell we cast before this today.",
     "flavorText": "The stones hum, the roots carry it. Every word the hills hear feeds a champion.",
     "artist": "",
     "artworkLicensor": ""
@@ -1433,7 +1433,7 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "Target creature gets -2/-2 today.\nMulticast \u2014 one more target for each spell we cast before this today.",
+    "ruleText": "Target creature gets -2/-2 today.\nMulticast — one more target for each spell we cast before this today.",
     "flavorText": "The audit is thorough. Each name read weakens the next.",
     "artist": "",
     "artworkLicensor": ""
@@ -1451,7 +1451,7 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "Return target fallen creature to the board.\nMulticast \u2014 one more target for each spell we cast before this today.",
+    "ruleText": "Return target fallen creature to the board.\nMulticast — one more target for each spell we cast before this today.",
     "flavorText": "The summons is read once, and keeps reading itself for as long as the day is long.",
     "artist": "",
     "artworkLicensor": ""
@@ -1533,7 +1533,7 @@
     "name": "The Consular Shield",
     "faction": "none",
     "type": "Relic",
-    "typeLine": "Relic \u2014 Equipment",
+    "typeLine": "Relic — Equipment",
     "subType": "Equipment",
     "subTypes": [
       "Equipment"
@@ -1553,7 +1553,7 @@
     "name": "The Testudo Close",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Legionary",
+    "typeLine": "Creature — Legionary",
     "subType": "Legionary",
     "subTypes": [
       "Legionary"
@@ -1573,7 +1573,7 @@
     "name": "The Sleepless Watch",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Sentinel",
+    "typeLine": "Creature — Sentinel",
     "subType": "Sentinel",
     "subTypes": [
       "Sentinel"
@@ -1665,7 +1665,7 @@
     "name": "The Nurse of the Shoal",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Seafolk Healer",
+    "typeLine": "Creature — Seafolk Healer",
     "subType": "Seafolk Healer",
     "subTypes": [
       "Seafolk",
@@ -1686,7 +1686,7 @@
     "name": "The Bramble Gate",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Hedge",
+    "typeLine": "Creature — Hedge",
     "subType": "Hedge",
     "subTypes": [
       "Hedge"
@@ -1742,7 +1742,7 @@
     "name": "The Shield of the Ninth",
     "faction": "none",
     "type": "Relic",
-    "typeLine": "Relic \u2014 Equipment",
+    "typeLine": "Relic — Equipment",
     "subType": "Equipment",
     "subTypes": [
       "Equipment"
@@ -1771,7 +1771,7 @@
     "attack": null,
     "defense": null,
     "ruleText": "Destroy target creature with defence 3 or less.",
-    "flavorText": "Nothing in the edict survives the reading \u2014 not even the edict.",
+    "flavorText": "Nothing in the edict survives the reading — not even the edict.",
     "artist": "",
     "artworkLicensor": ""
   },
@@ -1788,7 +1788,7 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "Return target creature to its owner's hand.\nMulticast \u2014 one more target for each spell we cast before this today.",
+    "ruleText": "Return target creature to its owner's hand.\nMulticast — one more target for each spell we cast before this today.",
     "flavorText": "The roll is called, and the roll is answered: every name goes home blank.",
     "artist": "",
     "artworkLicensor": ""
@@ -1914,7 +1914,7 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "Freeze target creature.\nMulticast \u2014 one more target for each spell we cast before this today.",
+    "ruleText": "Freeze target creature.\nMulticast — one more target for each spell we cast before this today.",
     "flavorText": "The reef keeps what it takes. The anchor does not argue.",
     "artist": "",
     "artworkLicensor": ""
@@ -1968,7 +1968,7 @@
     "loyalty": 1,
     "attack": null,
     "defense": null,
-    "ruleText": "Freeze target creature.\nMulticast \u2014 one more target for each spell we cast before this today.",
+    "ruleText": "Freeze target creature.\nMulticast — one more target for each spell we cast before this today.",
     "flavorText": "It does not spread. What it touches does not move.",
     "artist": "",
     "artworkLicensor": ""
@@ -2014,7 +2014,7 @@
     "name": "The Roof Runner",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Courier",
+    "typeLine": "Creature — Courier",
     "subType": "Courier",
     "subTypes": [
       "Courier"
@@ -2034,7 +2034,7 @@
     "name": "The Forum Sparrow",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Bird",
+    "typeLine": "Creature — Bird",
     "subType": "Bird",
     "subTypes": [
       "Bird"
@@ -2054,7 +2054,7 @@
     "name": "The Torch Bearer",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Acolyte",
+    "typeLine": "Creature — Acolyte",
     "subType": "Acolyte",
     "subTypes": [
       "Acolyte"
@@ -2074,7 +2074,7 @@
     "name": "The Whistle Scout",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Scout",
+    "typeLine": "Creature — Scout",
     "subType": "Scout",
     "subTypes": [
       "Scout"
@@ -2094,7 +2094,7 @@
     "name": "The Pack Mule",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Mule",
+    "typeLine": "Creature — Mule",
     "subType": "Mule",
     "subTypes": [
       "Mule"
@@ -2114,7 +2114,7 @@
     "name": "The Sling Brat",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Shepherd",
+    "typeLine": "Creature — Shepherd",
     "subType": "Shepherd",
     "subTypes": [
       "Shepherd"
@@ -2134,7 +2134,7 @@
     "name": "The Fry Skirmisher",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Fry Guard",
+    "typeLine": "Creature — Fry Guard",
     "subType": "Fry Guard",
     "subTypes": [
       "Fry",
@@ -2155,7 +2155,7 @@
     "name": "The Bubble Courier",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Seafolk Courier",
+    "typeLine": "Creature — Seafolk Courier",
     "subType": "Seafolk Courier",
     "subTypes": [
       "Seafolk",
@@ -2176,7 +2176,7 @@
     "name": "The Anemone Keeper",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Seafolk Keeper",
+    "typeLine": "Creature — Seafolk Keeper",
     "subType": "Seafolk Keeper",
     "subTypes": [
       "Seafolk",
@@ -2197,7 +2197,7 @@
     "name": "The Antler Fawn",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Fawn",
+    "typeLine": "Creature — Fawn",
     "subType": "Fawn",
     "subTypes": [
       "Fawn"
@@ -2217,7 +2217,7 @@
     "name": "The Moss Sprite",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Sprite",
+    "typeLine": "Creature — Sprite",
     "subType": "Sprite",
     "subTypes": [
       "Sprite"
@@ -2237,7 +2237,7 @@
     "name": "The Bramble Wren",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Bird",
+    "typeLine": "Creature — Bird",
     "subType": "Bird",
     "subTypes": [
       "Bird"
@@ -2257,7 +2257,7 @@
     "name": "The Bone Pip",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Skeleton",
+    "typeLine": "Creature — Skeleton",
     "subType": "Skeleton",
     "subTypes": [
       "Skeleton"
@@ -2295,7 +2295,7 @@
     "name": "The Grave Rat",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Rat",
+    "typeLine": "Creature — Rat",
     "subType": "Rat",
     "subTypes": [
       "Rat"
@@ -2351,7 +2351,7 @@
     "name": "The Ogre Pioneer",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Ogre",
+    "typeLine": "Creature — Ogre",
     "subType": "Ogre",
     "subTypes": [
       "Ogre"
@@ -2371,7 +2371,7 @@
     "name": "The Troll Sapper",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Troll",
+    "typeLine": "Creature — Troll",
     "subType": "Troll",
     "subTypes": [
       "Troll"
@@ -2391,7 +2391,7 @@
     "name": "The Elephant Tower",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Elephant",
+    "typeLine": "Creature — Elephant",
     "subType": "Elephant",
     "subTypes": [
       "Elephant"
@@ -2411,7 +2411,7 @@
     "name": "The Griffin Outrider",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Griffin",
+    "typeLine": "Creature — Griffin",
     "subType": "Griffin",
     "subTypes": [
       "Griffin"
@@ -2431,7 +2431,7 @@
     "name": "The Shoal Marine",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Gill-man",
+    "typeLine": "Creature — Gill-man",
     "subType": "Gill-man",
     "subTypes": [
       "Gill-man"
@@ -2451,7 +2451,7 @@
     "name": "The Minotaur Drummer",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Minotaur",
+    "typeLine": "Creature — Minotaur",
     "subType": "Minotaur",
     "subTypes": [
       "Minotaur"
@@ -2471,7 +2471,7 @@
     "name": "The Hooded Basilisk",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Basilisk",
+    "typeLine": "Creature — Basilisk",
     "subType": "Basilisk",
     "subTypes": [
       "Basilisk"
@@ -2491,7 +2491,7 @@
     "name": "The Oni Gateward",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Oni",
+    "typeLine": "Creature — Oni",
     "subType": "Oni",
     "subTypes": [
       "Oni"
@@ -2511,7 +2511,7 @@
     "name": "The Warg Picket",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Warg",
+    "typeLine": "Creature — Warg",
     "subType": "Warg",
     "subTypes": [
       "Warg"
@@ -2531,7 +2531,7 @@
     "name": "The Harpy Dispatch",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Harpy",
+    "typeLine": "Creature — Harpy",
     "subType": "Harpy",
     "subTypes": [
       "Harpy"
@@ -2551,7 +2551,7 @@
     "name": "The Treant Hauler",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Treant",
+    "typeLine": "Creature — Treant",
     "subType": "Treant",
     "subTypes": [
       "Treant"
@@ -2607,7 +2607,7 @@
     "name": "The Chained Leviathan",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Leviathan",
+    "typeLine": "Creature — Leviathan",
     "subType": "Leviathan",
     "subTypes": [
       "Leviathan"
@@ -2627,7 +2627,7 @@
     "name": "The Skeleton General",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Skeleton",
+    "typeLine": "Creature — Skeleton",
     "subType": "Skeleton",
     "subTypes": [
       "Skeleton"
@@ -2647,7 +2647,7 @@
     "name": "The Wooden Beast",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Beast",
+    "typeLine": "Creature — Beast",
     "subType": "Beast",
     "subTypes": [
       "Beast"
@@ -2658,7 +2658,7 @@
     "attack": "4",
     "defense": "4",
     "ruleText": "Unstoppable, Overrun.\nBreach: Deal 3 damage to the enemy castle.",
-    "flavorText": "The fire watch walks beside it with wetted hides. One spark would end it \u2014 and it ends gates.",
+    "flavorText": "The fire watch walks beside it with wetted hides. One spark would end it — and it ends gates.",
     "artist": "",
     "artworkLicensor": ""
   },
@@ -2667,7 +2667,7 @@
     "name": "The War Dinosaur",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Dinosaur",
+    "typeLine": "Creature — Dinosaur",
     "subType": "Dinosaur",
     "subTypes": [
       "Dinosaur"
@@ -2687,7 +2687,7 @@
     "name": "Patron of the Empire",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Eagle",
+    "typeLine": "Creature — Eagle",
     "subType": "Eagle",
     "subTypes": [
       "Eagle"
@@ -2707,7 +2707,7 @@
     "name": "The Red Banner Commander",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Commander",
+    "typeLine": "Creature — Commander",
     "subType": "Commander",
     "subTypes": [
       "Commander"
@@ -2727,7 +2727,7 @@
     "name": "The Chained Leviathan",
     "faction": "houseOfNobles",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Leviathan",
+    "typeLine": "Creature — Leviathan",
     "subType": "Leviathan",
     "subTypes": [
       "Leviathan"
@@ -2753,7 +2753,7 @@
     "name": "Patron of the Empire",
     "faction": "empire",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Eagle",
+    "typeLine": "Creature — Eagle",
     "subType": "Eagle",
     "subTypes": [
       "Eagle"
@@ -2779,7 +2779,7 @@
     "name": "The Red Banner Commander",
     "faction": "redBanner",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Commander",
+    "typeLine": "Creature — Commander",
     "subType": "Commander",
     "subTypes": [
       "Commander"
@@ -2805,7 +2805,7 @@
     "name": "The Mist Messenger",
     "faction": "gaian",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Stag",
+    "typeLine": "Creature — Stag",
     "subType": "Stag",
     "subTypes": [
       "Stag"
@@ -2831,7 +2831,7 @@
     "name": "The Skeleton General",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature \u2014 Skeleton",
+    "typeLine": "Creature — Skeleton",
     "subType": "Skeleton",
     "subTypes": [
       "Skeleton"
@@ -2857,7 +2857,7 @@
     "name": "The Messed Up God",
     "faction": "darkLegion",
     "type": "Creature",
-    "typeLine": "Creature \u2014 God",
+    "typeLine": "Creature — God",
     "subType": "God",
     "subTypes": [
       "God"
@@ -2874,5 +2874,77 @@
     "variantOf": "d2bc987c-20fb-490a-a9a6-6c3c886ffe2f",
     "treatment": "full-art",
     "obtainability": "booster"
+  },
+  {
+    "guid": "8fd6ff0a-6190-458c-8ff8-8c3e2a395a70",
+    "name": "The Red Colosseum",
+    "faction": "redBanner",
+    "type": "City",
+    "typeLine": "City",
+    "subType": "City",
+    "subTypes": [],
+    "cost": null,
+    "rarity": "uncommon",
+    "loyalty": 3,
+    "attack": null,
+    "defense": "10",
+    "ruleText": "Each dusk your castle gains 1 defence.",
+    "flavorText": "The swallows have the arches. The gate has the garrison.",
+    "artist": "",
+    "artworkLicensor": "",
+    "variantOf": "3713d4a6-ef84-4728-b4f6-368c899b4d67",
+    "treatment": "full-art",
+    "obtainability": "booster",
+    "tags": [
+      "anime"
+    ]
+  },
+  {
+    "guid": "95889474-97e4-4c54-993d-6c7eb37181cd",
+    "name": "The Drowned Forum",
+    "faction": "houseOfNobles",
+    "type": "City",
+    "typeLine": "City",
+    "subType": "City",
+    "subTypes": [],
+    "cost": null,
+    "rarity": "uncommon",
+    "loyalty": 3,
+    "attack": null,
+    "defense": "7",
+    "ruleText": "Each dusk your castle gains 2 defence.",
+    "flavorText": "The lamps stand in the flood, and the water climbs the marble on schedule.",
+    "artist": "",
+    "artworkLicensor": "",
+    "variantOf": "8032d848-e307-4b2a-b2b7-04bf2701cf3b",
+    "treatment": "full-art",
+    "obtainability": "booster",
+    "tags": [
+      "anime"
+    ]
+  },
+  {
+    "guid": "0183ec88-9c69-4a5e-b0c5-766e588398ba",
+    "name": "The Standing Vote",
+    "faction": "gaian",
+    "type": "City",
+    "typeLine": "City",
+    "subType": "City",
+    "subTypes": [],
+    "cost": null,
+    "rarity": "uncommon",
+    "loyalty": 3,
+    "attack": null,
+    "defense": "6",
+    "ruleText": "Each dusk your castle gains 2 defence.",
+    "flavorText": "The rain just ended, the pile leans north, and the grove counts it again.",
+    "artist": "",
+    "artworkLicensor": "",
+    "variantOf": "1b1d1900-a8e4-457e-bb74-504c89acbe2d",
+    "treatment": "full-art",
+    "obtainability": "booster",
+    "tags": [
+      "anime"
+    ]
   }
 ]
