@@ -9,6 +9,13 @@ is a copy of its base's file), the same play data byte for byte,
 The packs draw them beside the anime specials: the pool filter is
 `obtainability: "booster"`, nothing else.
 
+## The set's name-card
+
+The Empty Throne joined them (1.5.0): its own artwork edge to edge, the
+same play data byte for byte, booster-only, no tags — the packs' token
+slot pays it no mind, it rides the regular slots. Special guid
+`164b80c4-8313-4f7f-bb69-7ba8d1f3f553`.
+
 ## The cities — the full city cycle
 
 | base | special guid |
